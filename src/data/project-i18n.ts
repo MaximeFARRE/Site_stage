@@ -22,6 +22,153 @@ type ProjectTranslation = Partial<
 >;
 
 const projectTranslationsEn: Record<string, ProjectTranslation> = {
+  sporttrack: {
+    title: "SportTrack",
+    category: "Sports SaaS · Next.js · Supabase · Data",
+    shortDescription:
+      "Multi-user web platform to track endurance training, sync activities, and analyze load, recovery, progression, and injury risk.",
+    longDescription:
+      "SportTrack is a sports tracking web application built as a complete product: authentication, Supabase database secured with RLS, Strava/Garmin/Terra/Polar sync, readiness dashboard, calendar, planning, progression, health tracking, and coaching spaces. The project turns raw training data into actionable indicators: load, volume, intensity zones, CTL/ATL/TSB, ACWR, HRV, sleep, readiness, and injury alerts. The goal is to help athletes and coaches manage training with a clear view of completed sessions, planned work, and risk.",
+    whatItShows:
+      "Ability to build a real SaaS application: full-stack architecture, multi-user data model, RLS security, external integrations, physiological calculations, product UX, and testing discipline.",
+    context:
+      "The initial need was to replace fragmented tracking across Strava, spreadsheets, calendars, and subjective notes with a single tool connecting real activities, objectives, recovery, planning, and risk.",
+    objective:
+      "Develop a reliable endurance-training platform: import data, structure sessions, visualize progression, detect overload signals, and support both individual and coach/athlete usage.",
+    role:
+      "I designed and developed the product: Next.js/Supabase architecture, SQL schema and migrations, RLS policies, authenticated pages, Server Actions, Strava/Terra/Garmin/Polar integrations, recalculation crons, and dashboards.",
+    challenges: [
+      "Model multi-source sports data such as activities, daily metrics, heart-rate zones, planned sessions, injuries, goals, and groups while keeping per-user consistency.",
+      "Secure a multi-user application with Supabase Auth, RLS, and coach/athlete sharing rules to prevent leakage of personal training data.",
+      "Turn heterogeneous signals such as load, heart rate, HRV, sleep, stress, and reported pain into readable and actionable indicators.",
+      "Handle external integrations and automations: Strava OAuth, webhooks, historical imports, Terra/Garmin/Polar, Vercel Cron, and daily calculations."
+    ],
+    outcomes: [
+      "Unified Next.js 16 application with dashboard, calendar, activities, planning, progression, health, connections, profile, settings, and coaching/group pages.",
+      "Multi-user Supabase schema with RLS, SQL migrations, and tables for activities, daily metrics, risk, injuries, planned sessions, goals, and groups.",
+      "Operational Strava sync with historical and recent imports, webhook flow, and calculations linked to activities.",
+      "Training-load and risk engines: CTL/ATL/TSB, ACWR, intensity zones, readiness, sleep/HRV, and injury suggestions.",
+      "Vitest test suite covering critical blocks: risk calculations, heart-rate zones, Garmin/Strava sync, daily metrics, middleware, and webhooks."
+    ],
+    links: [
+      {
+        label: "GitHub repository",
+        href: "https://github.com/MaximeFARRE/SportTrack"
+      }
+    ],
+    deepDive: {
+      summary:
+        "SportTrack is structured as a complete SaaS application for endurance athletes: synced data, load calculations, planning, health tracking, and coach/athlete sharing.",
+      scope: [
+        "Authenticated multi-user application with Supabase Auth and RLS.",
+        "Activity import through Strava, Terra, Garmin, and Polar.",
+        "Readiness dashboard with load, volume, sleep, HRV, recovery, and risk.",
+        "Calendar, weekly planning, goals, training blocks, and races.",
+        "Health tracking with injuries, reported pain, ACWR, and overload alerts.",
+        "Groups and coaching spaces with controlled data sharing and collective planning."
+      ],
+      architecture: [
+        {
+          title: "Unified Next.js app",
+          detail:
+            "Next.js 16 App Router brings pages, Server Actions, Route Handlers, OAuth callbacks, webhooks, and cron endpoints together under the `web` directory."
+        },
+        {
+          title: "Secured Supabase database",
+          detail:
+            "PostgreSQL stores profiles, activities, metrics, injuries, goals, groups, and planned sessions. RLS policies isolate data and govern coach/athlete sharing."
+        },
+        {
+          title: "Server modules",
+          detail:
+            "Database and external API logic lives in `lib/server`, while pure calculations such as performance, heart-rate zones, and risk remain in `lib/compute`."
+        },
+        {
+          title: "Automations",
+          detail:
+            "Vercel Cron triggers daily risk and injury calculations, while webhooks and Server Actions feed activity imports."
+        }
+      ],
+      dataFlow: [
+        "The user signs up and completes the sport onboarding flow.",
+        "Strava/Terra/Garmin/Polar connections import activities and recovery metrics.",
+        "Activities are normalized and stored with distance, duration, elevation, heart rate, and load.",
+        "Calculations produce CTL, ATL, TSB, ACWR, intensity zones, readiness, and risk signals.",
+        "Dashboard, calendar, progression, and health pages turn those indicators into action.",
+        "Planned sessions, goals, and groups connect real training history with future preparation."
+      ],
+      technicalChoices: [
+        {
+          title: "Next.js + Supabase architecture",
+          detail:
+            "The initial FastAPI backend was removed in favor of a unified architecture to reduce latency, simplify maintenance, and centralize typing and access rules."
+        },
+        {
+          title: "RLS as the main guardrail",
+          detail:
+            "Sensitive training data is filtered directly at PostgreSQL level, with dedicated helpers for coach/athlete sharing cases."
+        },
+        {
+          title: "Explicit physiological calculations",
+          detail:
+            "CTL/ATL/TSB, ACWR, and heart-rate zones are isolated in testable modules so the logic remains readable and verifiable."
+        },
+        {
+          title: "Daily-use product focus",
+          detail:
+            "The interface prioritizes operational screens: daily readiness, current week, calendar, 12-week progression, goals, and connections."
+        }
+      ],
+      quality: [
+        "Vitest tests for performance calculations, heart-rate zones, risk, ACWR, webhooks, sync flows, and middleware.",
+        "Versioned SQL migrations to keep the Supabase schema reproducible.",
+        "Clear separation between UI components, Server Actions, server modules, and pure calculations.",
+        "Project documentation covering architecture, user guide, Supabase schema, and deployment procedures."
+      ],
+      limitations: [
+        "The product depends on availability and limits of external APIs such as Strava, Terra, Garmin, and Polar.",
+        "Some recovery data is strongly dependent on sensor quality and granted permissions.",
+        "Risk metrics are decision-support signals, not medical diagnoses."
+      ],
+      nextSteps: [
+        "Strengthen coach views with multi-athlete comparisons and more prioritized alerts.",
+        "Improve predictive load analysis and microcycle recommendations.",
+        "Further industrialize wearable imports and return-to-training scenarios after injury."
+      ],
+      gallery: [
+        {
+          src: "/images/projects/sporttrack_dashboard.png",
+          alt: "SportTrack dashboard",
+          caption: "Readiness dashboard: load, current week, sleep, recovery, and volume evolution."
+        },
+        {
+          src: "/images/projects/sporttrack_calendar.png",
+          alt: "SportTrack calendar",
+          caption: "Monthly calendar with intensity, sports, load, duration, and distance."
+        },
+        {
+          src: "/images/projects/sporttrack_planning.png",
+          alt: "SportTrack weekly planning",
+          caption: "Weekly planning with sessions, goals, training blocks, and events."
+        },
+        {
+          src: "/images/projects/sporttrack_progression.png",
+          alt: "SportTrack progression",
+          caption: "Progression analysis: 12-week polarization and weekly volume by sport."
+        },
+        {
+          src: "/images/projects/sporttrack_connections.png",
+          alt: "SportTrack connections",
+          caption: "Strava connection with recent imports, historical imports, and manual sync."
+        },
+        {
+          src: "/images/projects/sporttrack_activities.png",
+          alt: "SportTrack activities",
+          caption: "Activity list with distance, duration, elevation, heart rate, and filters."
+        }
+      ]
+    }
+  },
   "suivi-patrimoine": {
     title: "Wealth Tracking Application",
     category: "Personal Finance · Python · PyQt6",
