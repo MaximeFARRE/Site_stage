@@ -21,9 +21,11 @@ export type CvExperience = {
 };
 
 const featuredExperiencesFr: FeaturedExperience[] = [
+  { period: "sept. 2026 - févr. 2027", title: "Assistant gérant stagiaire · Acer Finance", subtitle: "Gestion d’actifs et multigestion", description: ["Sélection et analyse de fonds, allocation d’actifs, gestion profilée, analyse des risques et reporting financier.", "Travaux de backtesting, due diligence, transparisation, reporting réglementaire et automatisation de processus financiers."], learnings: ["Analyse et sélection de fonds", "FactSet, Excel, VBA, Access et Python", "Gestion des risques et reporting"] },
+  { period: "2026", title: "Stage · Eurotitrisation", subtitle: "Traitements financiers et systèmes de suivi", description: ["Participation au contrôle et au suivi de traitements financiers, à l’analyse de données et à l’automatisation de processus dans un environnement utilisant SAP."], learnings: ["Suivi de chaînes de traitements", "Contrôles et automatisation"] },
   {
     period: "févr. 2023 - aujourd’hui",
-    title: "Président · Occifloc",
+    title: "Cofondateur · Occifloc",
     subtitle: "Entreprise de personnalisation textile et objets",
     description: [
       "Occifloc m’a donné une expérience directe du pilotage d’activité : clients, prix, marges, production, délais, qualité et trésorerie. Les décisions ont des effets immédiats, ce qui oblige à suivre les bons indicateurs.",
@@ -37,24 +39,9 @@ const featuredExperiencesFr: FeaturedExperience[] = [
       "Relation client, qualité de service et responsabilité"
     ]
   },
+
   {
-    period: "sept. 2025 - aujourd’hui",
-    title: "Membre · Blast Club",
-    subtitle: "Club d’investissement orienté sociétés early-stage et private markets",
-    description: [
-      "Blast Club m’expose à des dossiers d’investissement early-stage et private markets. J’y travaille la lecture d’un marché, d’un modèle économique, d’une trajectoire de croissance et d’une équipe.",
-      "Cette expérience m’aide à analyser des sociétés non cotées avec un regard plus structuré : taille de marché, unit economics, qualité de l’exécution, risques et potentiel de sortie.",
-      "Elle complète mon intérêt pour l’asset management et le private equity en apportant une pratique concrète de l’analyse d’entreprise et du risque d’investissement."
-    ],
-    learnings: [
-      "Analyse de sociétés early-stage et de business models",
-      "Lecture du risque, du potentiel de marché et des unit economics",
-      "Culture investissement et premiers réflexes de due diligence",
-      "Meilleure compréhension des private markets"
-    ]
-  },
-  {
-    period: "sept. 2024 - aujourd’hui",
+    period: "2024",
     title: "Responsable événement · Club Entrepreneurs",
     subtitle: "Animation, organisation et dynamisation d’un collectif étudiant",
     description: [
@@ -72,9 +59,11 @@ const featuredExperiencesFr: FeaturedExperience[] = [
 ];
 
 const featuredExperiencesEn: FeaturedExperience[] = [
+  { period: "Sep 2026 - Feb 2027", title: "Assistant portfolio manager intern · Acer Finance", subtitle: "Asset management and multi-management", description: ["Fund selection and analysis, asset allocation, risk analysis and financial reporting.", "Work on backtesting, due diligence, fund look-through, regulatory reporting and financial process automation."], learnings: ["Fund analysis and selection", "FactSet, Excel, VBA, Access and Python", "Risk management and reporting"] },
+  { period: "2026", title: "Internship · Eurotitrisation", subtitle: "Financial processing and monitoring systems", description: ["Contributed to monitoring financial processes, data analysis and process automation in an environment using SAP."], learnings: ["Processing workflow monitoring", "Controls and automation"] },
   {
     period: "Feb 2023 - Present",
-    title: "President · Occifloc",
+    title: "Co-founder · Occifloc",
     subtitle: "Textile and promotional items customization company",
     description: [
       "Occifloc gave me direct operating management exposure: clients, pricing, margins, production, deadlines, quality, and cash management. Decisions have immediate effects, which forces you to track the right indicators.",
@@ -88,24 +77,9 @@ const featuredExperiencesEn: FeaturedExperience[] = [
       "Client relationship, service quality, and accountability"
     ]
   },
+
   {
-    period: "Sep 2025 - Present",
-    title: "Member · Blast Club",
-    subtitle: "Investment club focused on early-stage companies and private markets",
-    description: [
-      "Blast Club exposes me to early-stage and private markets investment cases. I work on market analysis, business model reading, growth trajectories, and team assessment.",
-      "This experience helps me analyze private companies with a more structured lens: market size, unit economics, execution quality, risk profile, and exit potential.",
-      "It complements my interest in asset management and private equity with practical company analysis and investment risk assessment."
-    ],
-    learnings: [
-      "Early-stage company and business model analysis",
-      "Risk reading, market potential analysis, and unit economics",
-      "Investment culture and first due diligence reflexes",
-      "Stronger understanding of private markets"
-    ]
-  },
-  {
-    period: "Sep 2024 - Present",
+    period: "2024",
     title: "Event Lead · Club Entrepreneurs",
     subtitle: "Planning, coordination, and activation of a student collective",
     description: [
@@ -125,7 +99,7 @@ const featuredExperiencesEn: FeaturedExperience[] = [
 const timelineExperiencesFr: TimelineExperience[] = [
   {
     period: "2024 - aujourd’hui",
-    title: "ESILV · Master en ingénierie financière",
+    title: "ESILV · Études en ingénierie financière",
     description:
       "Formation en ingénierie financière orientée finance de marché, produits dérivés, risque, outils quantitatifs et programmation. Elle structure mon socle académique et renforce mon approche des marchés, du portefeuille et de l’analyse de données."
   },
@@ -146,7 +120,7 @@ const timelineExperiencesFr: TimelineExperience[] = [
 const timelineExperiencesEn: TimelineExperience[] = [
   {
     period: "2024 - Present",
-    title: "ESILV · MSc in Financial Engineering",
+    title: "ESILV · Financial Engineering studies",
     description:
       "Financial engineering curriculum focused on capital markets, derivatives, risk, quantitative tools, and programming. It structures my academic foundation and reinforces my approach to markets, portfolios, and data analysis."
   },
@@ -231,18 +205,15 @@ const earlyExperiencesEn: TimelineExperience[] = [
 ];
 
 const cvExperiencesFr: CvExperience[] = [
+  { period: "sept. 2026 - févr. 2027", title: "Assistant gérant stagiaire · Acer Finance", description: "Analyse de fonds, allocation, risques, reporting et automatisation." },
+  { period: "2026", title: "Stage · Eurotitrisation", description: "Contrôle de traitements financiers, analyse de données et automatisation dans un environnement SAP." },
   {
     period: "2023 - Aujourd’hui",
-    title: "Président · Occifloc",
+    title: "Cofondateur · Occifloc",
     description:
       "Développement d’une activité de personnalisation textile, gestion du budget, suivi des marges, pilotage de la trésorerie, mise en place de KPI financiers et amélioration des process."
   },
-  {
-    period: "sept. 2025 - Aujourd’hui",
-    title: "Membre investisseur · Blast Club",
-    description:
-      "Analyse de sociétés early-stage, étude de marché, lecture des business models, unit economics et première approche des logiques de valorisation."
-  },
+
   {
     period: "2019 - 2025",
     title: "Professeur particulier · Mathématiques / Physique",
@@ -252,18 +223,15 @@ const cvExperiencesFr: CvExperience[] = [
 ];
 
 const cvExperiencesEn: CvExperience[] = [
+  { period: "Sep 2026 - Feb 2027", title: "Assistant portfolio manager intern · Acer Finance", description: "Fund analysis, allocation, risk, reporting and automation." },
+  { period: "2026", title: "Internship · Eurotitrisation", description: "Financial process monitoring, data analysis and automation in an SAP environment." },
   {
     period: "2023 - Present",
-    title: "President · Occifloc",
+    title: "Co-founder · Occifloc",
     description:
       "Built and managed a textile customization activity, including budget ownership, margin tracking, cash management, financial KPI setup, and process improvements."
   },
-  {
-    period: "Sep 2025 - Present",
-    title: "Investor Member · Blast Club",
-    description:
-      "Analyzed early-stage companies through market studies, business model reading, unit economics, and first valuation frameworks."
-  },
+
   {
     period: "2019 - 2025",
     title: "Private Tutor · Mathematics / Physics",
@@ -273,9 +241,10 @@ const cvExperiencesEn: CvExperience[] = [
 ];
 
 const educationEntriesFr: CvExperience[] = [
+  { period: "", title: "Certification AMF", description: "Certification des connaissances réglementaires et financières." },
   {
-    period: "2024 - 2027",
-    title: "ESILV · MSc / Master en finance de marché",
+    period: "2024 - aujourd’hui",
+    title: "ESILV · Études en ingénierie financière",
     description:
       "Parcours orienté ingénierie financière : market risk, equity derivatives, commodities markets, machine learning for finance."
   },
@@ -288,9 +257,10 @@ const educationEntriesFr: CvExperience[] = [
 ];
 
 const educationEntriesEn: CvExperience[] = [
+  { period: "", title: "AMF certification", description: "Certification in financial and regulatory knowledge." },
   {
-    period: "2024 - 2027",
-    title: "ESILV · MSc in Capital Markets",
+    period: "2024 - aujourd’hui",
+    title: "ESILV · Financial Engineering studies",
     description:
       "Financial engineering track focused on market risk, equity derivatives, commodities markets, and machine learning for finance."
   },

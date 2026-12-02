@@ -47,12 +47,12 @@ Mon expérience avec Occifloc reste un marqueur d’exécution : suivi de marges
   degree: "Ingénierie financière",
 
   currentGoal:
-    "Je recherche un stage ou une opportunité en finance de marché, asset management, private equity, analyse financière ou recherche quantitative.",
+    "Je recherche un stage de fin d’études à partir de janvier 2028 en gestion d’actifs, multigestion, analyse financière ou recherche quantitative.",
 
   longTermGoal:
     "Construire une expertise solide en gestion d’actifs, analyse quantitative et développement d’outils financiers.",
 
-  email: "maxime.farre8@gmail.com",
+  email: "maxime@maxime-farre.xyz",
 
   availability: "Disponible pour échanger sur des opportunités en finance, analyse ou développement d’outils financiers.",
 };
@@ -87,12 +87,12 @@ My experience with Occifloc remains a strong execution marker: margin tracking, 
   degree: "Financial Engineering",
 
   currentGoal:
-    "I am looking for an internship or opportunity in capital markets, asset management, private equity, financial analysis, or quantitative research.",
+    "I am looking for a final-year internship from January 2028 in asset management, multi-management, financial analysis or quantitative research.",
 
   longTermGoal:
     "Build strong expertise in asset management, quantitative analysis, and financial tool development.",
 
-  email: "maxime.farre8@gmail.com",
+  email: "maxime@maxime-farre.xyz",
 
   availability: "Available to discuss opportunities in finance, analysis, or financial tooling.",
 };

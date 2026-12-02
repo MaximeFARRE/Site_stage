@@ -2,14 +2,14 @@
 
 const cvHighlightsFr = [
   "Étudiant en ingénierie financière à l’ESILV",
-  "Recherche de stage en finance de marché, asset management ou analyse",
+  "Stage de fin d’études à partir de janvier 2028",
   "Construction d’outils quantitatifs en Python sur environnement Linux",
   "Compétences en SQL, Streamlit, backtesting et dashboards financiers"
 ];
 
 const cvHighlightsEn = [
   "Financial engineering student at ESILV",
-  "Looking for an internship in capital markets, asset management, or analysis",
+  "Seeking a final-year internship from January 2028",
   "Building quantitative tools with Python in Linux environments",
   "Skills in SQL, Streamlit, backtesting, and financial dashboards"
 ];

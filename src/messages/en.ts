@@ -34,7 +34,7 @@ const en: Messages = {
     availabilityValue: "Open to opportunities",
     currently: "Currently",
     currentGoal:
-      "I am looking for an internship or opportunity in capital markets, asset management, private equity, financial analysis, or quantitative research.",
+      "I am looking for a final-year internship from January 2028 in asset management, multi-management, financial analysis or quantitative research.",
     objective: "Objective"
   },
   HomePage: {
@@ -267,8 +267,8 @@ const en: Messages = {
     downloadCv: "Download resume",
     contact: "Contact me",
     quickOverview: "Quick overview",
-    quickAvailabilityLine1: "4 to 6 month internship",
-    quickAvailabilityLine2: "Available now",
+    quickAvailabilityLine1: "Final-year internship",
+    quickAvailabilityLine2: "From January 2028",
     pdfBadge: "Resume PDF",
     download: "Download",
     positioningBadge: "Positioning",

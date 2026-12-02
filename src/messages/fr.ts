@@ -32,7 +32,7 @@ const fr = {
     availabilityValue: "Ouvert aux opportunités",
     currently: "Actuellement",
     currentGoal:
-      "Je recherche un stage ou une opportunité en finance de marché, asset management, private equity, analyse financière ou recherche quantitative.",
+      "Je recherche un stage de fin d’études à partir de janvier 2028 en gestion d’actifs, multigestion, analyse financière ou recherche quantitative.",
     objective: "Objectif"
   },
   HomePage: {
@@ -186,7 +186,7 @@ const fr = {
     availabilityTitle: "Disponibilité",
     availabilityHeading: "Disponible pour échanger",
     availabilityDescription:
-      "Je suis actuellement ouvert aux opportunités de stage et aux échanges professionnels en finance de marché, asset management, private equity, analyse financière ou développement d'outils financiers.",
+      "Je suis ouvert aux échanges professionnels autour de la gestion d’actifs, de la recherche quantitative et des outils financiers.",
     info: {
       locationLabel: "Localisation",
       locationValue: "Paris, France",
@@ -265,8 +265,8 @@ const fr = {
     downloadCv: "Télécharger le CV",
     contact: "Me contacter",
     quickOverview: "Aperçu rapide",
-    quickAvailabilityLine1: "Stage de 4 à 6 mois",
-    quickAvailabilityLine2: "Disponible dès maintenant",
+    quickAvailabilityLine1: "Stage de fin d’études",
+    quickAvailabilityLine2: "À partir de janvier 2028",
     pdfBadge: "CV PDF",
     download: "Télécharger",
     positioningBadge: "Positionnement",

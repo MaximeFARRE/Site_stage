@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import type { Locale } from "@/i18n/routing";
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://maxime-farre.vercel.app").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://maxime-farre.xyz").replace(/\/$/, "");
 
 const localeAlternates: Record<Locale, string> = {
   fr: "fr",

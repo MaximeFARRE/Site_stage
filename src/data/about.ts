@@ -106,7 +106,7 @@ export const aboutFaqItems: FaqItem[] = [
   {
     question: "Que recherchez-vous aujourd’hui ?",
     answer:
-      "Je recherche un stage ou une opportunité en finance de marché, asset management, private equity, analyse financière ou recherche quantitative, avec des sujets concrets et une vraie exigence sur la qualité du travail.",
+      "Je recherche un stage de fin d’études à partir de janvier 2028 en gestion d’actifs, multigestion, analyse financière ou recherche quantitative.",
   },
 ];
 
@@ -136,7 +136,7 @@ export function getAboutContent(locale: import("@/i18n/routing").Locale) {
       { question: "Why start a business while studying?", answer: "Occifloc has given me practical management experience: pricing, margins, cash flow, production, customer relationships and trade-offs. It complements my studies with real responsibility." },
       { question: "What makes your profile different?", answer: "I combine financial engineering with practical experience in Python, SQL, Linux, Streamlit, Bloomberg Terminal and monitoring tools. I aim to produce sound analysis and useful tools for others." },
       { question: "What role does technology play in your work?", answer: "Technology makes work more reliable: automating data extraction, structuring databases, backtesting ideas, building dashboards and reducing repetitive tasks." },
-      { question: "What are you looking for today?", answer: "I am looking for an internship or opportunity in financial markets, asset management, private equity, financial analysis or quantitative research, with concrete work and high standards." }
+      { question: "What are you looking for today?", answer: "I am looking for a final-year internship from January 2028 in asset management, multi-management, financial analysis or quantitative research." }
     ]
   };
 }

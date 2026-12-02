@@ -1,7 +1,7 @@
 export const socialLinks = {
-  email: "maxime.farre8@gmail.com",
+  email: "maxime@maxime-farre.xyz",
 
-  linkedin: "https://linkedin.com/in/maxime-farre",
+  linkedin: "https://www.linkedin.com/in/maxime-farre/",
 
   github: "https://github.com/MaximeFARRE",
 
