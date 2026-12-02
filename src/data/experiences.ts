@@ -22,7 +22,7 @@ export type CvExperience = {
 
 const featuredExperiencesFr: FeaturedExperience[] = [
   { period: "sept. 2026 - févr. 2027", title: "Assistant gérant stagiaire · Acer Finance", subtitle: "Gestion d’actifs et multigestion", description: ["Sélection et analyse de fonds, allocation d’actifs, gestion profilée, analyse des risques et reporting financier.", "Travaux de backtesting, due diligence, transparisation, reporting réglementaire et automatisation de processus financiers."], learnings: ["Analyse et sélection de fonds", "FactSet, Excel, VBA, Access et Python", "Gestion des risques et reporting"] },
-  { period: "2026", title: "Stage · Eurotitrisation", subtitle: "Traitements financiers et systèmes de suivi", description: ["Participation au contrôle et au suivi de traitements financiers, à l’analyse de données et à l’automatisation de processus dans un environnement utilisant SAP."], learnings: ["Suivi de chaînes de traitements", "Contrôles et automatisation"] },
+  { period: "18 mai - 4 sept. 2026", title: "Stagiaire · Études et Développement · Eurotitrisation", subtitle: "Systèmes de contrôle et de suivi", description: ["Développement et amélioration des outils SAP Stepping Control et Control Tower, automatisation des contrôles et suivi des chaînes de traitements.", "Analyse de données et participation aux contrôles LCB-FT."], learnings: ["Suivi de chaînes de traitements", "SAP, contrôles et automatisation"] },
   {
     period: "févr. 2023 - aujourd’hui",
     title: "Cofondateur · Occifloc",
@@ -41,8 +41,8 @@ const featuredExperiencesFr: FeaturedExperience[] = [
   },
 
   {
-    period: "2024",
-    title: "Responsable événement · Club Entrepreneurs",
+    period: "sept. 2024 - aujourd’hui",
+    title: "Responsable événementiel · Club Entrepreneurs",
     subtitle: "Animation, organisation et dynamisation d’un collectif étudiant",
     description: [
       "Au sein du Club Entrepreneurs, j’ai pris un rôle d’organisation et de coordination. L’enjeu était de cadrer des événements utiles, gérer les intervenants, anticiper la logistique et maintenir une dynamique régulière.",
@@ -60,7 +60,7 @@ const featuredExperiencesFr: FeaturedExperience[] = [
 
 const featuredExperiencesEn: FeaturedExperience[] = [
   { period: "Sep 2026 - Feb 2027", title: "Assistant portfolio manager intern · Acer Finance", subtitle: "Asset management and multi-management", description: ["Fund selection and analysis, asset allocation, risk analysis and financial reporting.", "Work on backtesting, due diligence, fund look-through, regulatory reporting and financial process automation."], learnings: ["Fund analysis and selection", "FactSet, Excel, VBA, Access and Python", "Risk management and reporting"] },
-  { period: "2026", title: "Internship · Eurotitrisation", subtitle: "Financial processing and monitoring systems", description: ["Contributed to monitoring financial processes, data analysis and process automation in an environment using SAP."], learnings: ["Processing workflow monitoring", "Controls and automation"] },
+  { period: "May 18 - Sep 4, 2026", title: "Studies and Development intern · Eurotitrisation", subtitle: "Control and monitoring systems", description: ["Developed and improved SAP Stepping Control and Control Tower tools, automated controls and monitored processing chains.", "Data analysis and participation in AML/CFT controls."], learnings: ["Processing workflow monitoring", "SAP, controls and automation"] },
   {
     period: "Feb 2023 - Present",
     title: "Co-founder · Occifloc",
@@ -79,8 +79,8 @@ const featuredExperiencesEn: FeaturedExperience[] = [
   },
 
   {
-    period: "2024",
-    title: "Event Lead · Club Entrepreneurs",
+    period: "Sep 2024 - Present",
+    title: "Events Lead · Club Entrepreneurs",
     subtitle: "Planning, coordination, and activation of a student collective",
     description: [
       "Within Club Entrepreneurs, I took ownership of organization and coordination. The goal was to frame useful events, manage speakers, anticipate logistics, and keep a steady rhythm.",
@@ -206,7 +206,7 @@ const earlyExperiencesEn: TimelineExperience[] = [
 
 const cvExperiencesFr: CvExperience[] = [
   { period: "sept. 2026 - févr. 2027", title: "Assistant gérant stagiaire · Acer Finance", description: "Analyse de fonds, allocation, risques, reporting et automatisation." },
-  { period: "2026", title: "Stage · Eurotitrisation", description: "Contrôle de traitements financiers, analyse de données et automatisation dans un environnement SAP." },
+  { period: "18 mai - 4 sept. 2026", title: "Stagiaire · Études et Développement · Eurotitrisation", description: "Outils SAP Stepping Control et Control Tower, automatisation, suivi des traitements, analyse de données et contrôles LCB-FT." },
   {
     period: "2023 - Aujourd’hui",
     title: "Cofondateur · Occifloc",
@@ -224,7 +224,7 @@ const cvExperiencesFr: CvExperience[] = [
 
 const cvExperiencesEn: CvExperience[] = [
   { period: "Sep 2026 - Feb 2027", title: "Assistant portfolio manager intern · Acer Finance", description: "Fund analysis, allocation, risk, reporting and automation." },
-  { period: "2026", title: "Internship · Eurotitrisation", description: "Financial process monitoring, data analysis and automation in an SAP environment." },
+  { period: "May 18 - Sep 4, 2026", title: "Studies and Development intern · Eurotitrisation", description: "SAP Stepping Control and Control Tower, automation, process monitoring, data analysis and AML/CFT controls." },
   {
     period: "2023 - Present",
     title: "Co-founder · Occifloc",
