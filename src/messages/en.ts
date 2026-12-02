@@ -91,10 +91,11 @@ const en: Messages = {
       "This page gathers projects around quantitative finance, data structuring, backtesting, dashboards, and automation. Each project shows a working method: frame a need, clean data, build a readable tool, and interpret outcomes.",
     categories: {
       all: "All",
-      finance: "Finance",
-      data: "Data",
-      automation: "Automation",
-      operations: "Operations"
+      finance: "Quantitative finance and investment",
+      data: "Financial data",
+      automation: "AI and automation",
+      operations: "Entrepreneurship and applications",
+      academic: "Academic projects"
     },
     featuredBadge: "Featured projects",
     featuredTitle: "Most representative projects of my profile",

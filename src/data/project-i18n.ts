@@ -1,3 +1,4 @@
+import { newProjectTranslations } from "./new-projects";
 import type { Locale } from "@/i18n/routing";
 
 import type { Project } from "./projects";
@@ -7,7 +8,7 @@ type ProjectTranslation = Pick<Project,
   "context" | "objective" | "role" | "challenges" | "outcomes"
 > & Partial<Pick<Project, "technologies" | "links" | "deepDive">>;
 
-export const projectTranslationsEn: Record<string, ProjectTranslation> = {
+const legacyTranslationsEn: Record<string, ProjectTranslation> = {
   sporttrack: {
     title: "SportTrack",
     category: "Sports SaaS · Next.js · Supabase · Data",
@@ -320,7 +321,7 @@ export const projectTranslationsEn: Record<string, ProjectTranslation> = {
       },
       {
         label: "Related project: wealth tracking",
-        href: "/projects/suivi-patrimoine"
+        href: "/projects/patrimoine-app-v2"
       },
       {
         label: "Backtest screenshot",
@@ -1053,11 +1054,11 @@ export const projectTranslationsEn: Record<string, ProjectTranslation> = {
       },
       {
         label: "Related project: portfolio backtest",
-        href: "/projects/backtest-optimisation-portefeuille"
+        href: "/projects/portfolio-engine-v2"
       },
       {
         label: "Related project: wealth tracking",
-        href: "/projects/suivi-patrimoine"
+        href: "/projects/patrimoine-app-v2"
       },
       {
         label: "Random Forest commit",
@@ -1159,6 +1160,11 @@ export const projectTranslationsEn: Record<string, ProjectTranslation> = {
       ]
     }
   }
+};
+
+export const projectTranslationsEn: Record<string, ProjectTranslation> = {
+  ...Object.fromEntries(Object.entries(legacyTranslationsEn).filter(([slug]) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(slug))),
+  ...newProjectTranslations
 };
 
 export function localizeProject(project: Project, locale: Locale): Project {

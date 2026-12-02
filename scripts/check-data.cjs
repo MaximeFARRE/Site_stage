@@ -12,7 +12,7 @@ const { projects, projectCategories } = require('../src/data/projects.ts');
 const { projectTranslationsEn } = require('../src/data/project-i18n.ts');
 const errors = [];
 const slugs = new Set();
-const categories = new Set(['finance', 'data', 'automation', 'operations']);
+const categories = new Set(['finance', 'data', 'automation', 'operations', 'academic']);
 const routes = new Set(['/', '/about', '/projects', '/experiences', '/cv', '/contact']);
 for (const project of projects) {
   if (slugs.has(project.slug)) errors.push(`Duplicate slug: ${project.slug}`);

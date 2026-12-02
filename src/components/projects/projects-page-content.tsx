@@ -12,7 +12,7 @@ type CategoryId = "all" | ProjectCategory;
 
 const categories: Array<{ id: CategoryId }> = [
   { id: "all" }, { id: "finance" }, { id: "data" },
-  { id: "automation" }, { id: "operations" }
+  { id: "automation" }, { id: "operations" }, { id: "academic" }
 ];
 
 export default function ProjectsPageContent({ projects }: { projects: ProjectSummary[] }) {

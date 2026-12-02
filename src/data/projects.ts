@@ -1,15 +1,21 @@
-export type ProjectCategory = "finance" | "data" | "automation" | "operations";
+import { newProjects } from "./new-projects";
+
+export type ProjectCategory = "finance" | "data" | "automation" | "operations" | "academic";
 
 export const projectCategories: Record<string, ProjectCategory[]> = {
-  "suivi-patrimoine": ["finance", "data"],
-  "backtest-optimisation-portefeuille": ["finance", "data"],
-  "projet-finance-cpp": ["finance"],
-  "projet-python-git-a4": ["finance", "data"],
-  "site-stage": ["data"],
-  "sporttrack": ["data", "automation"],
-  "smallcaps-screener-fr": ["finance", "data"],
-  "occifloc": ["operations", "automation"],
-  "projet-machine-learning": ["finance", "data"]
+  "portfolio-engine-v2": ["finance", "data"],
+  "financial-data-engine": ["data", "finance"],
+  "agent-lab": ["automation"],
+  "numerus": ["operations", "automation"],
+  "patrimoine-app-v2": ["operations", "finance"],
+  "vibe-coding-reference": ["automation"],
+  "cfa-learning-engine": ["automation", "finance"],
+  "sporttrack": ["operations", "data"],
+  "finance-app": ["finance", "operations"],
+  "bankin-extension": ["data", "operations"],
+  "club-entrepreneur-library-v2": ["operations"],
+  "projet-finance-cpp": ["academic", "finance"],
+  "projet-machine-learning": ["academic", "finance", "data"]
 };
 
 export type ProjectLink = {
@@ -69,7 +75,7 @@ export type Project = {
     deepDive?: ProjectDeepDive;
 };
 
-export const projects: Project[] = [
+const legacyProjects: Project[] = [
     {
         slug: "suivi-patrimoine",
         title: "Application de suivi de patrimoine",
@@ -248,7 +254,7 @@ export const projects: Project[] = [
             },
             {
                 label: "Projet lié: suivi de patrimoine",
-                href: "/projets/suivi-patrimoine",
+                href: "/projects/patrimoine-app-v2",
             },
             {
                 label: "Capture backtest",
@@ -1180,11 +1186,11 @@ export const projects: Project[] = [
             },
             {
                 label: "Projet lié: backtest portefeuille",
-                href: "/projets/backtest-optimisation-portefeuille",
+                href: "/projects/portfolio-engine-v2",
             },
             {
                 label: "Projet lié: suivi de patrimoine",
-                href: "/projets/suivi-patrimoine",
+                href: "/projects/patrimoine-app-v2",
             },
             {
                 label: "Commit Random Forest",
@@ -1288,6 +1294,12 @@ export const projects: Project[] = [
     },
 ];
 
+// Keep only still-relevant older projects; demonstration videos are deliberately excluded.
+export const projects: Project[] = [
+  ...newProjects,
+  ...legacyProjects.filter((project) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(project.slug)).map((project) => ({ ...project, featured: false, videoUrl: undefined }))
+];
+
 export function getFeaturedProjects() {
     return projects.filter((project) => project.featured);
 }
@@ -1297,10 +1309,8 @@ export function getProjectBySlug(slug: string) {
 }
 
 const projectDisplayPriority: Record<string, number> = {
-    "suivi-patrimoine": 0,
-    sporttrack: 1,
-    "smallcaps-screener-fr": 2,
-    "backtest-optimisation-portefeuille": 3,
+  "portfolio-engine-v2": 0, "financial-data-engine": 1, "agent-lab": 2,
+  "numerus": 3, "patrimoine-app-v2": 4, "sporttrack": 5
 };
 
 export function sortProjectsForDisplay(items: Project[]) {

@@ -89,10 +89,11 @@ const fr = {
       "Cette page rassemble des projets autour de la finance quantitative, de la structuration de données, du backtesting, des dashboards et de l'automatisation. Chaque projet montre une façon de travailler : cadrer un besoin, nettoyer les données, construire un outil lisible et interpréter les résultats.",
     categories: {
       all: "Tous",
-      finance: "Finance",
-      data: "Data",
-      automation: "Automatisation",
-      operations: "Pilotage"
+      finance: "Finance quantitative et investissement",
+      data: "Données financières",
+      automation: "IA et automatisation",
+      operations: "Entrepreneuriat et applications",
+      academic: "Projets académiques"
     },
     featuredBadge: "Projets mis en avant",
     featuredTitle: "Les projets les plus représentatifs de mon profil",
