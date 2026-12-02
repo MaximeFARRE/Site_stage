@@ -170,6 +170,44 @@ export default async function AboutPage({ params }: AboutPageProps) {
             </div>
           </div>
 
+          <div className="card p-8 sm:p-10">
+            <div className="space-y-6">
+              <div className="space-y-3">
+                <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[var(--primary)]">
+                  {t("aiSectionBadge")}
+                </p>
+                <h2 className="section-title">{t("aiSectionTitle")}</h2>
+                <p className="max-w-3xl leading-8 text-[var(--muted)]">{t("aiSectionIntro")}</p>
+              </div>
+
+              <div className="grid gap-6 md:grid-cols-2">
+                <div className="rounded-2xl border border-[var(--border)] bg-[var(--background)] p-6 space-y-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--primary)]">
+                    {t("aiFinanceWithoutLabel")}
+                  </p>
+                  <h3 className="text-lg font-semibold text-[var(--foreground)]">
+                    {t("aiFinanceWithoutTitle")}
+                  </h3>
+                  <p className="text-sm leading-7 text-[var(--muted)]">
+                    {t("aiFinanceWithoutBody")}
+                  </p>
+                </div>
+
+                <div className="rounded-2xl border border-[var(--border)] bg-[var(--background)] p-6 space-y-3">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--primary)]">
+                    {t("aiLeverageLabel")}
+                  </p>
+                  <h3 className="text-lg font-semibold text-[var(--foreground)]">
+                    {t("aiLeverageTitle")}
+                  </h3>
+                  <p className="text-sm leading-7 text-[var(--muted)]">
+                    {t("aiLeverageBody")}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div className="grid gap-6 lg:grid-cols-2">
             <div className="card p-8 sm:p-10">
               <div className="space-y-4">
@@ -208,7 +246,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
               <h2 className="section-title">{t("keyNumbersTitle")}</h2>
             </div>
 
-            <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+            <div className="grid gap-6 sm:grid-cols-3">
               {aboutKeyNumbers.map((item) => (
                 <div key={item.label} className="card p-8">
                   <p className="text-3xl font-semibold tracking-tight text-[var(--foreground)]">{item.value}</p>

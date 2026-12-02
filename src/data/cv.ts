@@ -1,17 +1,17 @@
-﻿import type { Locale } from "@/i18n/routing";
+import type { Locale } from "@/i18n/routing";
 
 const cvHighlightsFr = [
-  "Étudiant en ingénierie financière à l’ESILV",
-  "Stage de fin d’études à partir de janvier 2028",
-  "Construction d’outils quantitatifs en Python sur environnement Linux",
-  "Compétences en SQL, Streamlit, backtesting et dashboards financiers"
+  "ESILV Ingénierie Financière · Certification AMF",
+  "Stages Acer Finance (gestion d’actifs) & Eurotitrisation",
+  "Recherche stage de fin d’études à partir de janvier 2028",
+  "Python, SQL, DuckDB, FactSet, VBA & outils d’allocation / backtesting"
 ];
 
 const cvHighlightsEn = [
-  "Financial engineering student at ESILV",
+  "ESILV Financial Engineering · AMF Certified",
+  "Internships at Acer Finance (Asset Management) & Eurotitrisation",
   "Seeking a final-year internship from January 2028",
-  "Building quantitative tools with Python in Linux environments",
-  "Skills in SQL, Streamlit, backtesting, and financial dashboards"
+  "Python, SQL, DuckDB, FactSet, VBA & allocation / backtesting tools"
 ];
 
 export const cvHighlights = cvHighlightsFr;

@@ -1,4 +1,4 @@
-﻿import type { Messages } from "./fr";
+import type { Messages } from "./fr";
 
 const en: Messages = {
   Navbar: {
@@ -152,10 +152,10 @@ const en: Messages = {
     professionalIdentity: "Professional identity",
     traitsTitle: "Skills and methods",
     traits: [
-      "Analytical rigor and interest in demanding topics",
-      "Python, SQL, Linux, and Git used across my projects",
-      "Ability to build readable and usable tools",
-      "Autonomy, organization, and attention to detail"
+      "Capital markets & asset management foundation (ESILV, AMF certified, FactSet)",
+      "Python, SQL, DuckDB, VBA, and TypeScript applied to finance",
+      "Disciplined use of AI & local models backed by testing and verification",
+      "Autonomy, analytical rigor, and execution ownership"
     ],
     todayTitle: "Today",
     todayDescription:
@@ -168,6 +168,18 @@ const en: Messages = {
     pillarsTitle: "Areas of expertise",
     pillarsDescription:
       "My path is built on financial engineering fundamentals, regular technical practice, and real operational management experience. These three areas help me analyze, build, and deliver.",
+    aiSectionBadge: "Finance & AI",
+    aiSectionTitle: "Strong finance fundamentals without AI, and AI as execution leverage",
+    aiSectionIntro:
+      "I view AI tools as a genuine competitive advantage when built on top of solid domain mastery. My principle is straightforward: master financial and quantitative fundamentals independently, then use AI to accelerate engineering, automation, and verification.",
+    aiFinanceWithoutLabel: "01 · Without AI",
+    aiFinanceWithoutTitle: "Capital markets & quantitative fundamentals",
+    aiFinanceWithoutBody:
+      "Portfolio optimization models (Markowitz, Risk Parity, Min Variance, CVaR, HRP), risk analytics (Sharpe, Sortino, drawdown, Tracking Error, VaR), Monte Carlo / Black-Scholes pricing, fund selection, look-through, due diligence, AMF certification, and hands-on FactSet and Bloomberg Terminal practice.",
+    aiLeverageLabel: "02 · With AI",
+    aiLeverageTitle: "An engineering and automation multiplier",
+    aiLeverageBody:
+      "Local model orchestration (Ollama), traced agent supervision (Agent Lab), document workflows, and AI-assisted software delivery—always governed by explicit tests, data-consistency checks, and domain validation.",
     motivationBadge: "What motivates me",
     motivationTitle: "Interests",
     motivationParagraph1:
@@ -299,7 +311,7 @@ const en: Messages = {
       technology: {
         title: "Technology",
         description:
-          "Tool development in Python, data structuring, automation, and use of Linux, Git, SQL, and Streamlit."
+          "Tool development in Python, SQL, DuckDB, VBA, and TypeScript, financial data structuring, automation, and local AI workflows."
       },
       operations: {
         title: "Operations",

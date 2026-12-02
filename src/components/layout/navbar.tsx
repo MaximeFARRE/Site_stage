@@ -18,6 +18,7 @@ export default function Navbar() {
   const navItems = [
     { label: t("nav.projects"), href: "/projects" },
     { label: t("nav.experiences"), href: "/experiences" },
+    { label: t("nav.cv"), href: "/cv" },
     { label: t("nav.about"), href: "/about" },
     { label: t("nav.contact"), href: "/contact" }
   ] as const;

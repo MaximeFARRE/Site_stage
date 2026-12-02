@@ -36,7 +36,7 @@ export const aboutPillars: AboutPillar[] = [
   {
     title: "Technique",
     description:
-      "J’utilise Python, SQL, Linux, Git et Streamlit pour structurer des données, automatiser des tâches, construire des dashboards et rendre une analyse plus exploitable.",
+      "J’utilise Python, SQL, DuckDB, FactSet, VBA et TypeScript pour structurer des données financières, automatiser des contrôles, backtester des allocations et livrer des outils exploitables.",
   },
 ];
 
@@ -92,7 +92,7 @@ export const aboutFaqItems: FaqItem[] = [
   {
     question: "Qu’est-ce qui vous différencie d’un profil plus classique ?",
     answer:
-      "Je combine un socle d’ingénierie financière avec une pratique concrète de Python, SQL, Linux, Streamlit, Bloomberg Terminal et des outils de suivi. Je cherche à produire des analyses propres, mais aussi des supports exploitables par d’autres.",
+      "Je combine un socle d’ingénierie financière (certification AMF, sélection de fonds, allocation, risque, FactSet, Bloomberg Terminal) avec une vraie capacité de développement (Python, SQL, DuckDB, VBA, TypeScript) et une utilisation maîtrisée des outils d’IA pour livrer plus vite sans jamais sacrifier la vérification.",
   },
   {
     question: "Quelle place occupe la technique dans votre profil ?",
@@ -113,7 +113,7 @@ export function getAboutContent(locale: import("@/i18n/routing").Locale) {
     pillars: [
       { title: "Finance", description: "I work on financial markets, company analysis and portfolio monitoring, with particular attention to data, risk metrics and performance." },
       { title: "Operations", description: "Through Occifloc, I have learned to monitor margins and cash flow, prioritize orders and make decisions under cost, time and quality constraints." },
-      { title: "Technology", description: "I use Python, SQL, Linux, Git and Streamlit to structure data, automate tasks, build dashboards and make analysis more useful." }
+      { title: "Technology", description: "I use Python, SQL, DuckDB, FactSet, VBA and TypeScript to structure financial data, automate controls, backtest allocations and deliver actionable tools." }
     ],
     numbers: [
       { value: "2023", label: "Occifloc founded" },
@@ -129,7 +129,7 @@ export function getAboutContent(locale: import("@/i18n/routing").Locale) {
     faq: [
       { question: "Why finance?", answer: "Finance requires reasoning with imperfect data, comparing scenarios and understanding the relationship between risk, return and value. Analysis must be clear, verifiable and useful for decisions." },
       { question: "Why start a business while studying?", answer: "Occifloc has given me practical management experience: pricing, margins, cash flow, production, customer relationships and trade-offs. It complements my studies with real responsibility." },
-      { question: "What makes your profile different?", answer: "I combine financial engineering with practical experience in Python, SQL, Linux, Streamlit, Bloomberg Terminal and monitoring tools. I aim to produce sound analysis and useful tools for others." },
+      { question: "What makes your profile different?", answer: "I combine financial engineering fundamentals (AMF certification, fund selection, allocation, risk, FactSet, Bloomberg Terminal) with hands-on software engineering (Python, SQL, DuckDB, VBA, TypeScript) and disciplined use of AI tools to ship faster without compromising verification." },
       { question: "What role does technology play in your work?", answer: "Technology makes work more reliable: automating data extraction, structuring databases, backtesting ideas, building dashboards and reducing repetitive tasks." },
       { question: "What are you looking for today?", answer: "I am looking for a final-year internship from January 2028 in asset management, multi-management, financial analysis or quantitative research." }
     ]

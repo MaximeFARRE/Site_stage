@@ -150,10 +150,10 @@ const fr = {
     professionalIdentity: "Identité professionnelle",
     traitsTitle: "Compétences et méthodes",
     traits: [
-      "Rigueur analytique et goût des sujets exigeants",
-      "Python, SQL, Linux et Git utilisés dans mes projets",
-      "Capacité à produire des outils lisibles et utilisables",
-      "Autonomie, organisation et attention aux détails"
+      "Socle finance de marché & gestion d’actifs (ESILV, certification AMF, FactSet)",
+      "Python, SQL, DuckDB, VBA et TypeScript appliqués à la finance",
+      "Usage maîtrisé de l’IA et des modèles locaux avec contrôle et vérification",
+      "Autonomie, rigueur analytique et sens de l’exécution"
     ],
     todayTitle: "Aujourd'hui",
     todayDescription:
@@ -166,6 +166,18 @@ const fr = {
     pillarsTitle: "Domaines de compétence",
     pillarsDescription:
       "Mon parcours repose sur une base d'ingénierie financière, une pratique technique régulière et une expérience de pilotage réel. Ces trois axes me servent à analyser, construire et livrer.",
+    aiSectionBadge: "Finance & IA",
+    aiSectionTitle: "Maîtrise financière sans IA, et IA comme levier d’exécution",
+    aiSectionIntro:
+      "Je considère les outils d’IA comme un vrai avantage compétitif lorsqu’ils reposent sur une expertise métier solide. Mon objectif est clair : maîtriser les fondamentaux financiers et quantitatifs par moi-même, puis utiliser l’IA pour accélérer la construction, l’automatisation et la vérification.",
+    aiFinanceWithoutLabel: "01 · Sans IA",
+    aiFinanceWithoutTitle: "Fondamentaux finance de marché & quant",
+    aiFinanceWithoutBody:
+      "Modèles d’allocation (Markowitz, Risk Parity, Min Variance, CVaR, HRP), mesure du risque (Sharpe, Sortino, drawdown, Tracking Error, VaR), pricing Monte Carlo/Black-Scholes, sélection de fonds, transparisation, due diligence, certification AMF et pratique de FactSet et Bloomberg Terminal.",
+    aiLeverageLabel: "02 · Avec IA",
+    aiLeverageTitle: "Un multiplicateur d’ingénierie et d’automatisation",
+    aiLeverageBody:
+      "Orchestration de modèles locaux (Ollama), supervision et traces de workflows (Agent Lab), automatisation documentaire et développement assisté par agents — toujours encadrés par des tests, des contrôles de cohérence et une validation métier rigoureuse.",
     motivationBadge: "Ce qui me motive",
     motivationTitle: "Centres d’intérêt",
     motivationParagraph1:
@@ -297,7 +309,7 @@ const fr = {
       technology: {
         title: "Technologie",
         description:
-          "Développement d'outils en Python, structuration de données, automatisation, utilisation de Linux, Git, SQL et Streamlit."
+          "Développement d'outils en Python, SQL, DuckDB, VBA et TypeScript, structuration de données financières, automatisation et workflows IA locaux."
       },
       operations: {
         title: "Pilotage",

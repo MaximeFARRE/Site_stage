@@ -54,7 +54,7 @@ export default async function CvPage({ params }: CvLocalePageProps) {
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <a href="/files/cv_maxime_farre.pdf" target="_blank" rel="noreferrer" className="button-primary">
+              <a href={socialLinks.cv} target="_blank" rel="noreferrer" className="button-primary">
                 {t("downloadCv")}
               </a>
 
@@ -95,12 +95,12 @@ export default async function CvPage({ params }: CvLocalePageProps) {
         <section className="space-y-3">
           <div className="flex items-center justify-between">
             <p className="text-sm font-medium uppercase tracking-[0.18em] text-[var(--muted)]">{t("pdfBadge")}</p>
-            <a href="/files/cv_maxime_farre.pdf" download="CV_Maxime_Farre.pdf" className="button-primary">
+            <a href={socialLinks.cv} download="CV_Maxime_Farre.pdf" className="button-primary">
               {t("download")}
             </a>
           </div>
           <div className="overflow-hidden rounded-2xl border border-[var(--border)]">
-            <embed src="/files/cv_maxime_farre.pdf" type="application/pdf" className="h-[70vh] min-h-[480px] w-full md:h-[900px]" />
+            <embed src={socialLinks.cv} type="application/pdf" className="h-[70vh] min-h-[480px] w-full md:h-[900px]" />
             <p className="p-4 text-sm"><a href={socialLinks.cv} target="_blank" rel="noreferrer" className="text-[var(--primary)] underline">{t("openPdf")}</a></p>
           </div>
         </section>

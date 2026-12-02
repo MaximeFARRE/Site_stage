@@ -21,8 +21,38 @@ export type CvExperience = {
 };
 
 const featuredExperiencesFr: FeaturedExperience[] = [
-  { period: "sept. 2026 - févr. 2027", title: "Assistant gérant stagiaire · Acer Finance", subtitle: "Gestion d’actifs et multigestion", description: ["Sélection et analyse de fonds, allocation d’actifs, gestion profilée, analyse des risques et reporting financier.", "Travaux de backtesting, due diligence, transparisation, reporting réglementaire et automatisation de processus financiers."], learnings: ["Analyse et sélection de fonds", "FactSet, Excel, VBA, Access et Python", "Gestion des risques et reporting"] },
-  { period: "18 mai - 4 sept. 2026", title: "Stagiaire · Études et Développement · Eurotitrisation", subtitle: "Systèmes de contrôle et de suivi", description: ["Développement et amélioration des outils SAP Stepping Control et Control Tower, automatisation des contrôles et suivi des chaînes de traitements.", "Analyse de données et participation aux contrôles LCB-FT."], learnings: ["Suivi de chaînes de traitements", "SAP, contrôles et automatisation"] },
+  {
+    period: "sept. 2026 - févr. 2027",
+    title: "Assistant gérant stagiaire · Acer Finance",
+    subtitle: "Gestion d’actifs, multigestion et gestion profilée",
+    description: [
+      "Au sein de l’équipe de gestion d’Acer Finance, j’interviens sur la sélection et l’analyse quantitative/qualitative de fonds (OPCVM, ETF), l’allocation d’actifs et le suivi de la gestion profilée.",
+      "Je participe aux travaux de due diligence, de transparisation de portefeuilles (look-through), de backtesting d’allocations et d’analyse des risques (volatilité, drawdown, suivi des expositions et des benchmarks).",
+      "J’accompagne également la production du reporting financier et réglementaire ainsi que l’automatisation de processus internes sous FactSet, Excel, VBA, Access et Python."
+    ],
+    learnings: [
+      "Sélection de fonds, due diligence et allocation d’actifs",
+      "Transparisation (look-through), mesure du risque et backtesting",
+      "Reporting financier/réglementaire et automatisation de workflows",
+      "Pratique quotidienne de FactSet, Excel, VBA, Access et Python"
+    ]
+  },
+  {
+    period: "18 mai - 4 sept. 2026",
+    title: "Stagiaire Études et Développement · Eurotitrisation",
+    subtitle: "Systèmes de contrôle financier, données et suivi opérationnel",
+    description: [
+      "Chez Eurotitrisation, j’ai contribué au développement et à l’amélioration des outils internes SAP Stepping Control et Control Tower dédiés au pilotage et à la fiabilisation des chaînes de traitements.",
+      "J’ai travaillé sur l’automatisation des contrôles, l’analyse de données opérationnelles et le suivi des anomalies afin de sécuriser les flux et réduire les vérifications manuelles.",
+      "J’ai également participé aux contrôles de conformité LCB-FT (lutte contre le blanchiment et le financement du terrorisme), dans un environnement financier fortement réglementé."
+    ],
+    learnings: [
+      "Fiabilisation et suivi de chaînes de traitements financières",
+      "Développement et automatisation sur SAP Stepping Control & Control Tower",
+      "Analyse de données et contrôles de qualité opérationnelle",
+      "Exigences réglementaires et contrôles LCB-FT"
+    ]
+  },
   {
     period: "févr. 2023 - aujourd’hui",
     title: "Cofondateur · Occifloc",
@@ -43,24 +73,50 @@ const featuredExperiencesFr: FeaturedExperience[] = [
   {
     period: "sept. 2024 - aujourd’hui",
     title: "Responsable événementiel · Club Entrepreneurs",
-    subtitle: "Animation, organisation et dynamisation d’un collectif étudiant",
+    subtitle: "Animation et organisation d’un collectif étudiant (ESILV)",
     description: [
-      "Au sein du Club Entrepreneurs, j’ai pris un rôle d’organisation et de coordination. L’enjeu était de cadrer des événements utiles, gérer les intervenants, anticiper la logistique et maintenir une dynamique régulière.",
-      "Cette responsabilité m’a appris à structurer une initiative collective, communiquer clairement et transformer une intention en action organisée.",
-      "Je la présente comme une expérience d’exécution : tenir un calendrier, coordonner plusieurs parties prenantes et livrer un format propre aux membres."
+      "Cadrage d’événements et conférences, coordination des intervenants, logistique et suivi de calendrier pour le Club Entrepreneurs de l’ESILV."
     ],
     learnings: [
-      "Organisation et coordination d’événements",
-      "Communication claire et gestion des parties prenantes",
-      "Prise de responsabilité dans un cadre associatif",
-      "Capacité à tenir un calendrier et livrer un format utile"
+      "Coordination de parties prenantes et gestion de calendrier",
+      "Organisation logistique et communication"
     ]
   }
 ];
 
 const featuredExperiencesEn: FeaturedExperience[] = [
-  { period: "Sep 2026 - Feb 2027", title: "Assistant portfolio manager intern · Acer Finance", subtitle: "Asset management and multi-management", description: ["Fund selection and analysis, asset allocation, risk analysis and financial reporting.", "Work on backtesting, due diligence, fund look-through, regulatory reporting and financial process automation."], learnings: ["Fund analysis and selection", "FactSet, Excel, VBA, Access and Python", "Risk management and reporting"] },
-  { period: "May 18 - Sep 4, 2026", title: "Studies and Development intern · Eurotitrisation", subtitle: "Control and monitoring systems", description: ["Developed and improved SAP Stepping Control and Control Tower tools, automated controls and monitored processing chains.", "Data analysis and participation in AML/CFT controls."], learnings: ["Processing workflow monitoring", "SAP, controls and automation"] },
+  {
+    period: "Sep 2026 - Feb 2027",
+    title: "Assistant Portfolio Manager Intern · Acer Finance",
+    subtitle: "Asset management, multi-management & profiled portfolios",
+    description: [
+      "Within Acer Finance’s investment team, I work on quantitative and qualitative fund selection (UCITS, ETFs), asset allocation, and profiled portfolio monitoring.",
+      "I contribute to fund due diligence, portfolio look-through analysis, allocation backtesting, and risk monitoring (volatility, drawdowns, exposures, and benchmark tracking).",
+      "I also support financial and regulatory reporting as well as internal process automation using FactSet, Excel, VBA, Access, and Python."
+    ],
+    learnings: [
+      "Fund selection, due diligence, and multi-asset allocation",
+      "Portfolio look-through, risk monitoring, and backtesting",
+      "Financial & regulatory reporting and workflow automation",
+      "Hands-on use of FactSet, Excel, VBA, Access, and Python"
+    ]
+  },
+  {
+    period: "May 18 - Sep 4, 2026",
+    title: "Studies & Development Intern · Eurotitrisation",
+    subtitle: "Financial control systems, data & operational monitoring",
+    description: [
+      "At Eurotitrisation, I contributed to developing and improving internal tools (SAP Stepping Control and Control Tower) used to monitor and secure processing chains.",
+      "I worked on control automation, operational data analysis, and anomaly tracking to strengthen workflow reliability and reduce manual checks.",
+      "I also participated in AML/CFT (anti-money laundering and counter-terrorism financing) compliance controls within a regulated securitization environment."
+    ],
+    learnings: [
+      "Financial processing-chain monitoring and reliability",
+      "Automation on SAP Stepping Control & Control Tower",
+      "Operational data analysis and control quality",
+      "Regulatory environment and AML/CFT compliance checks"
+    ]
+  },
   {
     period: "Feb 2023 - Present",
     title: "Co-founder · Occifloc",
@@ -81,17 +137,13 @@ const featuredExperiencesEn: FeaturedExperience[] = [
   {
     period: "Sep 2024 - Present",
     title: "Events Lead · Club Entrepreneurs",
-    subtitle: "Planning, coordination, and activation of a student collective",
+    subtitle: "Student collective organization (ESILV)",
     description: [
-      "Within Club Entrepreneurs, I took ownership of organization and coordination. The goal was to frame useful events, manage speakers, anticipate logistics, and keep a steady rhythm.",
-      "This responsibility taught me how to structure a collective initiative, communicate clearly, and turn intent into organized execution.",
-      "I present it as an execution experience: maintain a timeline, coordinate multiple stakeholders, and deliver a clean format for members."
+      "Event framing, speaker coordination, logistics, and timeline execution for ESILV’s Club Entrepreneurs."
     ],
     learnings: [
-      "Event planning and coordination",
-      "Clear communication and stakeholder management",
-      "Ownership within an association context",
-      "Ability to maintain timelines and deliver useful formats"
+      "Stakeholder coordination and timeline ownership",
+      "Event logistics and communication"
     ]
   }
 ];
