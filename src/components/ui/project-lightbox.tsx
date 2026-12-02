@@ -123,14 +123,14 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
                     <button
                       type="button"
                       onClick={() => setActiveIndex((activeIndex - 1 + allImages.length) % allImages.length)}
-                      className="rounded border border-[var(--border)] bg-[#14181b] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
+                      className="rounded border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
                     >
                       ←
                     </button>
                     <button
                       type="button"
                       onClick={() => setActiveIndex((activeIndex + 1) % allImages.length)}
-                      className="rounded border border-[var(--border)] bg-[#14181b] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
+                      className="rounded border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
                     >
                       →
                     </button>
@@ -139,14 +139,14 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
                 <button
                   type="button"
                   onClick={() => setActiveIndex(null)}
-                  className="rounded border border-[var(--border)] bg-[#14181b] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
+                  className="rounded border border-[var(--border)] bg-[var(--card)] px-2.5 py-1 text-[var(--foreground)] hover:border-[var(--primary)]"
                 >
                   ESC ✕
                 </button>
               </div>
             </div>
 
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg border border-[var(--border)] bg-[#101214]">
+            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--background)]">
               <Image
                 src={current.src}
                 alt={current.alt}

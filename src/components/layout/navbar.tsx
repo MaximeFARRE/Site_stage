@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 
 import Container from "./container";
+import ThemeSwitch from "@/components/ui/theme-switch";
 import CommandPalette from "@/components/ui/command-palette";
 import { personalInfo } from "@/data/personal-info";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
@@ -40,10 +41,11 @@ export default function Navbar() {
             aria-label={t("brandAriaLabel")}
           >
             <span>{personalInfo.fullName}</span>
-            <span className="ticker-pill">MFAR FP</span>
+            <span className="ticker-pill hidden sm:inline-flex">MFAR FP</span>
           </Link>
 
           <div className="flex items-center gap-2 md:hidden">
+            <ThemeSwitch />
             <CommandPalette />
             <button
               type="button"
@@ -78,6 +80,7 @@ export default function Navbar() {
             </nav>
 
             <CommandPalette />
+            <ThemeSwitch />
 
             <div className="flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--card)] p-1">
               {routing.locales.map((nextLocale) => {

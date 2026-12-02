@@ -284,7 +284,7 @@ export default function CommandPalette() {
           onClick={closePalette}
         >
           <div
-            className="w-full max-w-xl overflow-hidden rounded-xl border border-[var(--border)] bg-[#14181b] shadow-2xl"
+            className="w-full max-w-xl overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-2xl"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3">
@@ -316,7 +316,7 @@ export default function CommandPalette() {
             </div>
 
             {copied && (
-              <div className="border-b border-[var(--border)] bg-[#1c2b20] px-4 py-2 font-mono text-xs text-[#69bb70]">
+              <div className="border-b border-[var(--border)] bg-[var(--secondary)] px-4 py-2 font-mono text-xs text-[var(--foreground)]">
                 {en ? `Copied ${socialLinks.email} ✓` : `Copié : ${socialLinks.email} ✓`}
               </div>
             )}
@@ -349,7 +349,7 @@ export default function CommandPalette() {
                         }`}
                       >
                         <div className="flex items-center gap-3 min-w-0">
-                          <span className="shrink-0 rounded bg-[#101214] px-2 py-0.5 font-mono text-[11px] font-semibold text-[var(--primary)]">
+                          <span className="shrink-0 rounded bg-[var(--background)] px-2 py-0.5 font-mono text-[11px] font-semibold text-[var(--primary)]">
                             {action.code}
                           </span>
                           <span className="truncate text-[var(--foreground)]">
@@ -366,7 +366,7 @@ export default function CommandPalette() {
               </ul>
             )}
 
-            <div className="flex items-center justify-between border-t border-[var(--border)] bg-[#101214] px-4 py-2 font-mono text-[11px] text-[var(--muted)]">
+            <div className="flex items-center justify-between border-t border-[var(--border)] bg-[var(--background)] px-4 py-2 font-mono text-[11px] text-[var(--muted)]">
               <span>DES · PORT · FA · GP · MSG · BSM</span>
               <span>↑↓ · ↵ GO</span>
             </div>
