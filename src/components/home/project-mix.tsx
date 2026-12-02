@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 
 import { projectCategoryIds } from "@/data/project-summary";
 import { projectCategories, projects } from "@/data/projects";
+import { Link } from "@/i18n/navigation";
 
 export default function ProjectMix() {
   const t = useTranslations("ProjectMix");
@@ -19,12 +20,14 @@ export default function ProjectMix() {
       </figcaption>
       <ul className="project-mix-bars">
         {rows.map(({ id, count }) => (
-          <li key={id} className="project-mix-row">
-            <span>{t(`categories.${id}`)}</span>
-            <span className="project-mix-track" aria-hidden="true">
-              <span className="project-mix-fill" style={{ width: `${(count / scale) * 100}%` }} />
-            </span>
-            <span className="project-mix-value">{count}</span>
+          <li key={id}>
+            <Link href={`/projects?category=${id}`} className="project-mix-row project-mix-link">
+              <span>{t(`categories.${id}`)}</span>
+              <span className="project-mix-track" aria-hidden="true">
+                <span className="project-mix-fill" style={{ width: `${(count / scale) * 100}%` }} />
+              </span>
+              <span className="project-mix-value">{count}</span>
+            </Link>
           </li>
         ))}
       </ul>

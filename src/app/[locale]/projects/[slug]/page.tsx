@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 
 import Container from "@/components/layout/container";
+import ProjectLightbox from "@/components/ui/project-lightbox";
 import { localizeProject } from "@/data/project-i18n";
 import { getProjectBySlug, projects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
@@ -107,18 +107,10 @@ export default async function ProjectPage({ params }: Props) {
         </div>
 
         {hasHeroImage && (
-          <div className="my-8 overflow-hidden rounded-lg border border-[var(--border)]">
-            <div className="project-image">
-              <Image
-                src={project.image}
-                alt={project.title}
-                fill
-                sizes="(max-width: 768px) 100vw, 1100px"
-                className="object-cover object-top"
-                priority
-              />
-            </div>
-          </div>
+          <ProjectLightbox
+            heroImage={{ src: project.image, alt: project.title }}
+            galleryItems={[]}
+          />
         )}
 
         <div className="project-layout">
@@ -179,27 +171,7 @@ export default async function ProjectPage({ params }: Props) {
         )}
 
         {galleryItems.length > 0 && (
-          <div className="border-t border-[var(--border)] pt-12">
-            <p className="eyebrow mb-6">{en ? "KEY SCREENS" : "CAPTURES CLÉS"}</p>
-            <div className="grid gap-8 md:grid-cols-2">
-              {galleryItems.map((item) => (
-                <figure key={item.src}>
-                  <div className="overflow-hidden rounded-lg border border-[var(--border)]">
-                    <div className="project-image">
-                      <Image
-                        src={item.src}
-                        alt={item.alt}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover object-top"
-                      />
-                    </div>
-                  </div>
-                  <figcaption className="mt-3 text-sm text-[var(--muted)]">{item.caption}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
+          <ProjectLightbox galleryItems={galleryItems} />
         )}
 
         <div className="mt-16 flex flex-wrap gap-4">

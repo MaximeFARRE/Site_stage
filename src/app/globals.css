@@ -153,7 +153,16 @@ a {
 }
 
 @layer components {
-  .hero-editorial { padding-block: clamp(3.75rem, 7vw, 7rem); background: #101214; }
+  .hero-editorial {
+    position: relative;
+    padding-block: clamp(3.75rem, 7vw, 7rem);
+    background:
+      radial-gradient(60% 55% at 85% 15%, rgba(255, 176, 74, 0.08), transparent 70%),
+      linear-gradient(to right, rgba(241, 241, 237, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(241, 241, 237, 0.03) 1px, transparent 1px),
+      #101214;
+    background-size: 100% 100%, 48px 48px, 48px 48px, 100% 100%;
+  }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: center; }
   .eyebrow { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .68rem; font-weight: 600; letter-spacing: .14em; color: #ffb04a; }
   .hero-copy h1 { font-size: clamp(2.6rem, 4.5vw, 4.5rem); line-height: .98; letter-spacing: -.065em; margin: 2rem 0; max-width: 16ch; }
@@ -174,6 +183,98 @@ a {
     box-shadow: inset 0 -2px #3e8749;
     font: 700 .68rem ui-monospace, monospace;
     letter-spacing: .06em;
+    transition: transform .1s ease, box-shadow .1s ease;
+  }
+
+  .hero-project-link:active .go-key {
+    transform: translateY(1px);
+    box-shadow: inset 0 -1px #3e8749;
+  }
+
+  .market-bar {
+    border-bottom: 1px solid rgba(62, 68, 74, 0.65);
+    background: #0c0e10;
+    padding-block: 0.45rem;
+    font: 500 0.68rem/1.4 ui-monospace, SFMono-Regular, monospace;
+    letter-spacing: 0.06em;
+  }
+
+  .market-clock-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .market-dot {
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+  }
+
+  .market-dot-open {
+    background: #69bb70;
+    box-shadow: 0 0 6px rgba(105, 187, 112, 0.65);
+  }
+
+  .market-dot-closed {
+    background: #52595c;
+  }
+
+  .ticker-pill {
+    border: 1px solid rgba(255, 176, 74, 0.35);
+    border-radius: 0.25rem;
+    background: rgba(255, 176, 74, 0.08);
+    padding: 0.12rem 0.4rem;
+    font: 600 0.66rem/1.3 ui-monospace, SFMono-Regular, monospace;
+    letter-spacing: 0.08em;
+    color: var(--primary);
+  }
+
+  .cmd-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--card);
+    padding: 0.35rem 0.6rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .cmd-trigger:hover {
+    border-color: var(--primary);
+    color: var(--foreground);
+  }
+
+  .cmd-kbd {
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+    background: #101214;
+    padding: 0.05rem 0.35rem;
+    font: 600 0.68rem ui-monospace, SFMono-Regular, monospace;
+    color: var(--primary);
+  }
+
+  .lightbox-badge {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.3rem;
+    background: rgba(16, 18, 20, 0.85);
+    padding: 0.25rem 0.55rem;
+    font: 600 0.68rem ui-monospace, SFMono-Regular, monospace;
+    color: var(--foreground);
+    opacity: 0.85;
+    transition: opacity 0.15s ease, border-color 0.15s ease;
+  }
+
+  .group:hover .lightbox-badge {
+    opacity: 1;
+    border-color: var(--primary);
   }
 
   .project-mix {
@@ -226,10 +327,29 @@ a {
     border-right: 1px solid #52595c;
   }
 
+  .project-mix-link {
+    border-radius: 0.25rem;
+    padding: 0.2rem 0.35rem;
+    margin-inline: -0.35rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .project-mix-link:hover {
+    background: rgba(255, 176, 74, 0.08);
+    color: var(--primary);
+  }
+
   .project-mix-fill {
     display: block;
     height: .55rem;
     background: #ffb04a;
+    transform-origin: left center;
+    animation: barGrow 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes barGrow {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
   }
 
   .project-mix-value { text-align: right; }

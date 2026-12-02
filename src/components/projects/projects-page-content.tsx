@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 
 import Container from "@/components/layout/container";
@@ -32,7 +33,13 @@ function ProjectRowList({ items }: { items: ProjectSummary[] }) {
 export default function ProjectsPageContent({ projects }: { projects: ProjectSummary[] }) {
   const t = useTranslations("ProjectsPage");
   const en = useLocale() === "en";
-  const [active, setActive] = useState<CategoryId>("all");
+  const searchParams = useSearchParams();
+  const initialParam = searchParams.get("category");
+  const initialCategory: CategoryId =
+    initialParam && (projectCategoryIds as readonly string[]).includes(initialParam)
+      ? (initialParam as ProjectCategory)
+      : "all";
+  const [active, setActive] = useState<CategoryId>(initialCategory);
 
   const filtered =
     active === "all" ? projects : projects.filter((project) => project.categories.includes(active));

@@ -1,4 +1,5 @@
 import Container from "@/components/layout/container";
+import CopyEmailButton from "@/components/ui/copy-email-button";
 import { socialLinks } from "@/data/social-links";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -51,6 +52,8 @@ export default async function ContactPage({ params }: ContactPageProps) {
               <a href={`mailto:${socialLinks.email}`} className="button-primary">
                 {t("writeEmail")}
               </a>
+
+              <CopyEmailButton email={socialLinks.email} />
 
               <Link href="/cv" locale={locale as Locale} className="button-secondary">
                 {t("viewCv")}

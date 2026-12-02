@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
@@ -29,5 +30,9 @@ export default async function ProjectsPage({ params }: ProjectsPageProps) {
     const { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes } = localizeProject(source, locale);
     return { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes: outcomes.slice(0, 1), categories: projectCategories[slug] ?? [] };
   });
-  return <ProjectsPageContent projects={summaries} />;
+  return (
+    <Suspense fallback={null}>
+      <ProjectsPageContent projects={summaries} />
+    </Suspense>
+  );
 }
