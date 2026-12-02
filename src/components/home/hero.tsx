@@ -1,83 +1,26 @@
-import Image from "next/image";
-import { useLocale, useTranslations } from "next-intl";
-
+import { useLocale } from "next-intl";
 import Container from "@/components/layout/container";
-import { getPersonalInfo } from "@/data/personal-info";
-import { socialLinks } from "@/data/social-links";
 import { Link } from "@/i18n/navigation";
-import { type Locale } from "@/i18n/routing";
 
 export default function Hero() {
-  const locale = useLocale() as Locale;
-  const t = useTranslations("Hero");
-  const personalInfo = getPersonalInfo(locale);
-
+  const en = useLocale() === "en";
   return (
-    <section className="section">
+    <section className="hero-editorial">
       <Container>
-        <div className="grid gap-16 lg:grid-cols-[1fr_320px] lg:gap-24">
-          <div className="flex flex-col gap-8">
-            <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--card)] px-4 py-1.5 text-xs font-medium text-[var(--muted)]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[var(--primary)]" />
-              {personalInfo.location} · {personalInfo.school}
-            </span>
-
-            <div className="flex flex-col gap-4">
-              <h1 className="max-w-2xl">{t("headline")}</h1>
-              <p className="max-w-xl text-lg leading-relaxed text-[var(--muted)]">{t("shortBio")}</p>
-            </div>
-
-            <div className="flex flex-wrap gap-3">
-              <Link href="/projects" className="button-primary">
-                {t("viewProjects")}
-              </Link>
-              <a href={socialLinks.cv} target="_blank" rel="noopener noreferrer" className="button-secondary">
-                {t("downloadCv")}
-              </a>
-            </div>
-
-            <div className="flex flex-wrap gap-6 border-t border-[var(--border)] pt-6 text-sm text-[var(--muted)]">
-              <div>
-                <span className="block text-xs font-medium uppercase tracking-widest text-[var(--muted)] opacity-60">
-                  {t("education")}
-                </span>
-                <span className="mt-1 block font-medium text-[var(--foreground)]">{personalInfo.degree}</span>
-              </div>
-              <div>
-                <span className="block text-xs font-medium uppercase tracking-widest text-[var(--muted)] opacity-60">
-                  {t("location")}
-                </span>
-                <span className="mt-1 block font-medium text-[var(--foreground)]">{personalInfo.location}</span>
-              </div>
-              <div>
-                <span className="block text-xs font-medium uppercase tracking-widest text-[var(--muted)] opacity-60">
-                  {t("availability")}
-                </span>
-                <span className="mt-1 block font-medium text-[var(--foreground)]">{t("availabilityValue")}</span>
-              </div>
-            </div>
+        <div className="hero-grid">
+          <div className="hero-copy">
+            <p className="eyebrow"><span className="status-dot" /> {en ? "FINANCE / DATA / BUILDING" : "FINANCE / DONNÉES / CRÉATION"}</p>
+            <h1>{en ? <>Ideas are only the <em>beginning.</em></> : <>Les idées ne sont que le <em>début.</em></>}</h1>
+            <p className="hero-intro">{en ? "I’m Maxime Farré, a financial engineering student and entrepreneur. I explore investment, data and AI by building tools that turn questions into practical work." : "Je suis Maxime Farré, étudiant en ingénierie financière et entrepreneur. J’explore l’investissement, les données et l’IA en construisant des outils qui donnent forme aux questions que je me pose."}</p>
+            <div className="hero-actions"><Link href="/projects" className="button-primary">{en ? "Explore my projects" : "Explorer mes projets"} <span aria-hidden="true">↗</span></Link><Link href="/about" className="text-link">{en ? "More about me" : "À propos de moi"} <span aria-hidden="true">→</span></Link></div>
           </div>
-
-          <div className="flex flex-col gap-4">
-            <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--secondary)]">
-              <Image
-                src="/images/profile/photo de profil.jpeg"
-                alt={locale === "en" ? `Portrait of ${personalInfo.fullName}` : `Portrait de ${personalInfo.fullName}`}
-                fill sizes="(max-width: 1024px) 100vw, 320px"
-                className="object-cover"
-                priority
-              />
-            </div>
-
-            <div className="card flex flex-col gap-3">
-              <span className="text-xs font-semibold uppercase tracking-widest text-[var(--primary)]">{t("currently")}</span>
-              <p className="text-sm leading-relaxed text-[var(--muted)]">{t("currentGoal")}</p>
-              <p className="text-xs text-[var(--muted)] opacity-60">
-                {t("objective")} · {personalInfo.longTermGoal}
-              </p>
-            </div>
+          <div className="hero-figure" aria-hidden="true">
+            <div className="figure-top"><span>MF / RESEARCH NOTES</span><span>PARIS · FR</span></div>
+            <div className="figure-plot"><span className="plot-index">01—04</span><span className="plot-cross">✳</span><div className="plot-words"><span>FINANCE</span><span>DATA</span><span>TECHNOLOGY</span><span>ENTREPRENEURSHIP</span></div><div className="plot-line" /></div>
+            <div className="figure-bottom"><span>{en ? "IN PURSUIT OF BETTER QUESTIONS" : "À LA RECHERCHE DE MEILLEURES QUESTIONS"}</span><span>↗</span></div>
           </div>
         </div>
+        <div className="hero-caption"><span>MAXIME FARRÉ</span><span>{en ? "A personal portfolio" : "Portfolio personnel"}</span><span>SCROLL ↓</span></div>
       </Container>
     </section>
   );

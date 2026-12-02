@@ -12,7 +12,7 @@ const en: Messages = {
     nav: {
       about: "About",
       projects: "Projects",
-      experiences: "Experience",
+      experiences: "Background",
       cv: "Resume",
       contact: "Contact"
     }
@@ -181,15 +181,15 @@ const en: Messages = {
     metadataDescription:
       "Contact Maxime Farre for an opportunity in capital markets, financial analysis, private equity, or quantitative tooling.",
     badge: "Contact · Opportunities · Discussion",
-    title: "Let's connect to discuss an internship or finance opportunity.",
+    title: "Let's talk about finance, data and ideas.",
     description:
-      "I am open to discussions with recruiters, investors, portfolio managers, analysts, or technical teams looking for a profile able to analyze financial data, structure reasoning, and build useful tools. You can contact me directly for an internship, a mission, or a professional exchange.",
+      "A question, a project or a shared interest? I welcome conversations about finance, data and tools.",
     writeEmail: "Email me",
     viewCv: "View my resume",
     availabilityTitle: "Availability",
     availabilityHeading: "Available to connect",
     availabilityDescription:
-      "I am currently open to internship opportunities and professional discussions in capital markets, asset management, private equity, financial analysis, quantitative research, or financial tool development.",
+      "I welcome professional conversations about asset management, quantitative research and financial tools.",
     info: {
       locationLabel: "Location",
       locationValue: "Paris, France",

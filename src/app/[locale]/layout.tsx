@@ -42,7 +42,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   return (
     <html lang={locale}>
-    <body className={`${inter.className} min-h-screen bg-[#F8F9FB] text-gray-900 antialiased`}>
+    <body className={`${inter.className} min-h-screen bg-[var(--background)] text-[var(--foreground)] antialiased`}>
     <NextIntlClientProvider locale={locale as Locale} messages={messages}>
       <div className="flex min-h-screen flex-col">
         <Navbar />

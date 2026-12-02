@@ -30,8 +30,8 @@ Les routes canoniques commencent par `/fr` ou `/en` : accueil, `/about`, `/proje
 - `src/i18n/` : configuration des langues et de la navigation.
 - `public/` : images et CV PDF.
 
-Pour ajouter un projet, renseigner ses données françaises dans `src/data/projects.ts`, sa traduction dans `src/data/project-i18n.ts` et ses catégories dans `projectCategories`. Vérifier les médias et liens avec `npm run check:data`.
+Pour ajouter un projet, ajouter ses données dans les deux langues dans `src/data/new-projects.ts` et ses catégories dans `projectCategories`. Vérifier les médias et liens avec `npm run check:data`.
 
 ## Déploiement
 
-Importer le dépôt dans Vercel avec les réglages Next.js et définir `NEXT_PUBLIC_SITE_URL` avec l’URL publique de production. À défaut, l’URL utilisée pour les métadonnées, le sitemap et robots.txt est `https://maxime-farre.vercel.app`. Déployer après validation locale et vérifier les pages et le CV sur le domaine public.
+Importer le dépôt dans Vercel avec les réglages Next.js et définir `NEXT_PUBLIC_SITE_URL` avec l’URL publique de production. À défaut, l’URL utilisée pour les métadonnées, le sitemap et robots.txt est `https://maxime-farre.xyz`. Déployer après validation locale et vérifier les pages et le CV sur le domaine public.

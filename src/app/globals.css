@@ -2,14 +2,14 @@
 
 /* ─── Palette ─────────────────────────────────────────────── */
 :root {
-  --background: #f8f9fb;
-  --foreground: #111827;
-  --muted: #64748b;
+  --background: #fafaf6;
+  --foreground: #172b24;
+  --muted: #596b62;
   --card: #ffffff;
-  --border: #e5e7eb;
-  --primary: #1d4ed8;
+  --border: #d3ddd4;
+  --primary: #315e4c;
   --primary-foreground: #ffffff;
-  --secondary: #f1f5f9;
+  --secondary: #e9eee7;
 }
 
 /* ─── Base ────────────────────────────────────────────────── */
@@ -126,7 +126,7 @@ a {
 }
 
 .button-primary:hover {
-  background-color: #1e40af;
+  background-color: #234b3b;
   transform: translateY(-1px);
 }
 
@@ -150,4 +150,57 @@ a {
   border-color: #d1d5db;
 }
 
+}
+
+@layer components {
+  .hero-editorial { padding: clamp(4rem, 8vw, 8rem) 0 0; background: #f3f3ec; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(3rem, 8vw, 8rem); align-items: center; }
+  .eyebrow { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .68rem; font-weight: 600; letter-spacing: .14em; color: #355c50; }
+  .status-dot { display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: #4b8b68; margin-right: .55rem; }
+  .hero-copy h1 { font-size: clamp(3.2rem, 6.8vw, 6.5rem); line-height: .98; letter-spacing: -.065em; margin: 2rem 0; max-width: 11ch; }
+  .hero-copy em, .editorial-heading em, .closing-grid em { font-family: Georgia, serif; font-weight: 400; color: #446f5d; }
+  .hero-intro { max-width: 35rem; color: #4d5b55; font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.8; }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.6rem; margin-top: 2.4rem; }
+  .text-link { font-size: .9rem; font-weight: 600; border-bottom: 1px solid currentColor; padding-bottom: .3rem; }
+  .hero-figure { background: #203a33; color: #f4f3e8; padding: 1.25rem; min-height: 27rem; display: flex; flex-direction: column; }
+  .figure-top, .figure-bottom { display: flex; justify-content: space-between; gap: 1rem; font: 600 .6rem ui-monospace, monospace; letter-spacing: .12em; color: #c4d2c8; }
+  .figure-plot { flex: 1; position: relative; margin: 1.5rem 0; border: 1px solid #678477; background-image: linear-gradient(#ffffff12 1px, transparent 1px), linear-gradient(90deg, #ffffff12 1px, transparent 1px); background-size: 25% 25%; overflow: hidden; }
+  .plot-index { position: absolute; top: 1rem; left: 1rem; color: #b7c8bd; font: .6rem ui-monospace, monospace; }
+  .plot-cross { position: absolute; right: 1rem; top: .7rem; font-size: 1.5rem; color: #b4d8b8; }
+  .plot-words { position: absolute; left: 8%; bottom: 12%; display: grid; gap: .35rem; font: 500 clamp(.7rem, 1.2vw, .9rem) ui-monospace, monospace; letter-spacing: .08em; }
+  .plot-line { position: absolute; width: 65%; height: 1px; background: #a7d8ac; transform: rotate(-32deg); right: -5%; top: 48%; }
+  .hero-caption { margin-top: 5rem; padding: 1.2rem 0; border-top: 1px solid #c9d0c8; display: flex; justify-content: space-between; gap: 1rem; font: 600 .6rem ui-monospace, monospace; letter-spacing: .1em; color: #66746d; }
+  .about-strip { background: #e6ebe3; padding: 6rem 0; }
+  .about-strip-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; }
+  .about-strip h2 { font-size: clamp(2rem, 3.4vw, 3.5rem); letter-spacing: -.045em; max-width: 18ch; }
+  .about-strip-grid div p { max-width: 42rem; margin: 1.5rem 0; color: #4d5b55; }
+  .selected-work { background: #fafaf6; }
+  .editorial-heading { display: flex; align-items: end; justify-content: space-between; gap: 3rem; margin-bottom: 4rem; }
+  .editorial-heading h2, .closing-grid h2 { font-size: clamp(3rem, 5vw, 5rem); line-height: 1.02; letter-spacing: -.055em; margin-top: 1.5rem; }
+  .editorial-heading > p { max-width: 21rem; font-size: .95rem; }
+  .work-row { display: grid; grid-template-columns: 3rem 1fr 1fr 2rem; gap: 2rem; padding: 2rem 0; border-top: 1px solid #cbd4cb; align-items: center; }
+  .work-row:last-child { border-bottom: 1px solid #cbd4cb; }
+  .work-number, .work-category { font: 600 .65rem ui-monospace, monospace; letter-spacing: .08em; color: #638172; text-transform: uppercase; }
+  .work-row h3 { font-size: clamp(1.25rem, 2vw, 1.8rem); margin-top: .55rem; }
+  .work-row p { font-size: .9rem; line-height: 1.7; }
+  .work-arrow { font-size: 1.5rem; transition: transform .2s ease; }
+  .work-row:hover .work-arrow { transform: translate(4px, -4px); }
+  .work-all { display: inline-block; margin-top: 2rem; }
+  .closing-section { background: #203a33; padding: 6rem 0; color: #f4f3e8; }
+  .closing-section .eyebrow { color: #b4d8b8; }
+  .closing-grid { display: grid; grid-template-columns: 1fr .45fr; align-items: end; gap: 3rem; }
+  .closing-grid h2 { color: #f4f3e8; }.closing-grid em { color: #a8c9ae; }.closing-grid p { color: #c5d0c7; margin-bottom: 1.5rem; }
+  @media (max-width: 767px) { .hero-grid, .about-strip-grid, .closing-grid { grid-template-columns: 1fr; }.hero-figure { min-height: 20rem; }.hero-caption { margin-top: 3rem; }.hero-caption span:nth-child(2) { display:none; }.editorial-heading { align-items: start; flex-direction: column; }.work-row { grid-template-columns: 2rem 1fr 2rem; gap: 1rem; }.work-row p { grid-column: 2 / 3; }.work-arrow { grid-column: 3; grid-row: 1; }.about-strip, .closing-section { padding: 4rem 0; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+}
+@layer components {
+  .project-header { padding: 5rem 0 4rem; max-width: 58rem; }
+  .project-header h1 { margin-top: 1.5rem; font-size: clamp(3rem, 6vw, 5.5rem); letter-spacing: -.055em; }
+  .project-lead { max-width: 42rem; font-size: 1.2rem; margin-top: 1.5rem; }
+  .project-tech { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 2rem; }
+  .project-tech span { border: 1px solid var(--border); padding: .4rem .65rem; font: .7rem ui-monospace, monospace; color: var(--muted); }
+  .project-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; padding: 3rem 0; border-top: 1px solid var(--border); }
+  .project-points li { padding: 1rem 0; border-bottom: 1px solid var(--border); color: var(--muted); }
+  .project-image { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--secondary); }
+  @media (max-width: 767px) { .project-layout { grid-template-columns: 1fr; gap: 1.5rem; }.project-header { padding: 3rem 0; } }
 }

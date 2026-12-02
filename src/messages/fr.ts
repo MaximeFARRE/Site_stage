@@ -10,7 +10,7 @@ const fr = {
     nav: {
       about: "À propos",
       projects: "Projets",
-      experiences: "Expériences",
+      experiences: "Parcours",
       cv: "CV",
       contact: "Contact"
     }
@@ -179,9 +179,9 @@ const fr = {
     metadataDescription:
       "Contacter Maxime Farré pour une opportunité en finance de marché, analyse financière, private equity ou outils quantitatifs.",
     badge: "Contact · Opportunités · Échanges",
-    title: "Entrons en contact pour parler d'un stage ou d'une opportunité en finance.",
+    title: "Échangeons autour de la finance, des données et des idées.",
     description:
-      "Je suis ouvert aux échanges avec des recruteurs, investisseurs, gérants, analystes ou équipes techniques à la recherche d'un profil capable d'analyser des données financières, structurer un raisonnement et construire des outils utiles. Vous pouvez m'écrire directement pour un stage, une mission ou une prise de contact professionnelle.",
+      "Une question, un projet ou un intérêt commun ? Je suis ouvert aux échanges autour de la finance, des données et des outils.",
     writeEmail: "M'écrire par email",
     viewCv: "Voir mon CV",
     availabilityTitle: "Disponibilité",

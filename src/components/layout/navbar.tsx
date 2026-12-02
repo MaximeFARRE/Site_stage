@@ -16,10 +16,9 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { label: t("nav.about"), href: "/about" },
     { label: t("nav.projects"), href: "/projects" },
     { label: t("nav.experiences"), href: "/experiences" },
-    { label: t("nav.cv"), href: "/cv" },
+    { label: t("nav.about"), href: "/about" },
     { label: t("nav.contact"), href: "/contact" }
   ] as const;
 

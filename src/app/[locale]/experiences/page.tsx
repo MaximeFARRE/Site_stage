@@ -1,3 +1,4 @@
+import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
@@ -40,6 +41,7 @@ export default async function ExperiencesPage({ params }: ExperiencesLocalePageP
   return (
     <section className="section">
       <Container>
+        <div className="mb-10 flex flex-wrap gap-4"><Link href="/cv" className="button-secondary">CV →</Link></div>
         <div className="space-y-20">
           <div className="max-w-4xl space-y-6">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[var(--primary)]">{t("badge")}</p>
