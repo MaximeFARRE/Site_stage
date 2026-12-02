@@ -8,7 +8,6 @@ export const projectCategories: Record<string, ProjectCategory[]> = {
   "agent-lab": ["automation"],
   "numerus": ["operations", "automation"],
   "patrimoine-app-v2": ["operations", "finance"],
-  "vibe-coding-reference": ["automation"],
   "cfa-learning-engine": ["automation", "finance"],
   "sporttrack": ["operations", "data"],
   "finance-app": ["finance", "operations"],
@@ -1294,10 +1293,12 @@ const legacyProjects: Project[] = [
     },
 ];
 
-// Keep only still-relevant older projects; demonstration videos are deliberately excluded.
+// Keep only still-relevant older projects with their real screenshots; demonstration videos remain excluded.
 export const projects: Project[] = [
   ...newProjects,
-  ...legacyProjects.filter((project) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(project.slug)).map((project) => ({ ...project, featured: false, videoUrl: undefined, image: "/images/projects/project-placeholder.svg", deepDive: project.deepDive && { ...project.deepDive, gallery: undefined } }))
+  ...legacyProjects
+    .filter((project) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(project.slug))
+    .map((project) => ({ ...project, featured: false, videoUrl: undefined }))
 ];
 
 export function getFeaturedProjects() {
@@ -1309,8 +1310,14 @@ export function getProjectBySlug(slug: string) {
 }
 
 const projectDisplayPriority: Record<string, number> = {
-  "portfolio-engine-v2": 0, "financial-data-engine": 1, "agent-lab": 2,
-  "numerus": 3, "patrimoine-app-v2": 4, "sporttrack": 5
+  "portfolio-engine-v2": 0,
+  "financial-data-engine": 1,
+  "patrimoine-app-v2": 2,
+  "agent-lab": 3,
+  "numerus": 4,
+  "projet-finance-cpp": 5,
+  "projet-machine-learning": 6,
+  "sporttrack": 7
 };
 
 export function sortProjectsForDisplay(items: Project[]) {

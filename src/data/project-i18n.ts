@@ -1181,6 +1181,8 @@ export function localizeProject(project: Project, locale: Locale): Project {
   return {
     ...project,
     ...translation,
-    deepDive: translation.deepDive ? { ...translation.deepDive, gallery: undefined } : project.deepDive
+    deepDive: translation.deepDive
+      ? { ...translation.deepDive, gallery: translation.deepDive.gallery ?? project.deepDive?.gallery }
+      : project.deepDive
   };
 }
