@@ -42,7 +42,7 @@ const en: Messages = {
     metadataDescription:
       "Portfolio focused on quantitative finance and technology: projects, experience, and financial analysis tools.",
     profileLabel: "Profile",
-    profileTitle: "Finance, data, and execution",
+    profileTitle: "Areas of expertise",
     profileDescription:
       "A financial engineering background, regular hands-on data practice, and a strong focus on producing actionable analysis.",
     learnMore: "Learn more",
@@ -138,7 +138,7 @@ const en: Messages = {
       "Profile of Maxime Farre: financial engineering, portfolio analysis, Python, SQL, and financial tooling.",
     badge: "About",
     subtitle: "Financial Engineering · Python · Portfolio Analysis",
-    title: "A profile focused on quantitative finance, data, and financial tooling.",
+    title: "About",
     intro:
       "My name is Maxime Farre. I am building a profile centered on capital markets, portfolio analysis, and data tools. I like framing a problem, structuring data, producing clear analysis, and building support that helps decision-making.",
     chips: {
@@ -150,7 +150,7 @@ const en: Messages = {
     qualityParagraph:
       "Beyond academics, I focus on concrete and verifiable outputs: a durable data base, a dashboard that is truly usable, and an analysis that can be reviewed and improved. Delivery quality matters as much as the reasoning.",
     professionalIdentity: "Professional identity",
-    traitsTitle: "What defines me",
+    traitsTitle: "Skills and methods",
     traits: [
       "Analytical rigor and interest in demanding topics",
       "Python, SQL, Linux, and Git used across my projects",
@@ -161,31 +161,31 @@ const en: Messages = {
     todayDescription:
       "I want to work on demanding topics in finance, analysis, and quantitative tooling, with high standards on rigor, precision, and execution quality.",
     toolsBadge: "Core tools",
-    toolsTitle: "Tools I use to analyze and deliver",
+    toolsTitle: "Tools",
     toolsDescription:
       "I use tools to improve reliability: collect data better, reduce repetitive work, track indicators, and make analysis clearer. The goal is to improve reasoning quality, not to stack tools.",
     pillarsBadge: "Three focus areas",
-    pillarsTitle: "Finance, data, and execution",
+    pillarsTitle: "Areas of expertise",
     pillarsDescription:
       "My path is built on financial engineering fundamentals, regular technical practice, and real operational management experience. These three areas help me analyze, build, and deliver.",
     motivationBadge: "What motivates me",
-    motivationTitle: "Finance, data, rigor",
+    motivationTitle: "Interests",
     motivationParagraph1:
       "What motivates me is working on topics where analysis quality changes outcomes: pricing, portfolio management, risk, and financial data. Environments where precision is expected, not only intent.",
     motivationParagraph2:
       "Long term, I want to build strong expertise in asset management and quantitative analysis. I look for contexts with steep learning curves and responsibilities aligned with delivered work.",
     sportsBadge: "Sports and mindset",
-    sportsTitle: "Endurance, discipline, and clarity",
+    sportsTitle: "Sport",
     sportsParagraph1:
       "Sport plays an important role in my balance. Triathlon, running, cycling, and autonomous projects taught me how to prepare effort, hold a plan, and stay clear-minded under fatigue.",
     sportsParagraph2:
       "I apply the same qualities at work: consistency, patience, resilience, uncertainty management, and steady progress without skipping steps.",
     keyNumbersBadge: "Key markers",
-    keyNumbersTitle: "A few concrete facts",
+    keyNumbersTitle: "At a glance",
     summaryBadge: "In short",
-    summaryTitle: "My profile today",
+    summaryTitle: "Profile",
     faqBadge: "Recruiter FAQ",
-    faqTitle: "A few answers to better position my profile",
+    faqTitle: "Frequently asked questions",
     faqDescription:
       "This section clarifies my path logic, the role of technical skills, and the type of opportunities I am currently looking for."
   },
@@ -194,7 +194,7 @@ const en: Messages = {
     metadataDescription:
       "Contact Maxime Farre for an opportunity in capital markets, financial analysis, private equity, or quantitative tooling.",
     badge: "Contact · Opportunities · Discussion",
-    title: "Let's talk about finance, data and ideas.",
+    title: "Contact",
     description:
       "A question, a project or a shared interest? I welcome conversations about finance, data and tools.",
     writeEmail: "Email me",
@@ -223,12 +223,12 @@ const en: Messages = {
     },
     open: "Open",
     directMessageLabel: "Direct message",
-    directMessageTitle: "The easiest way is still email",
+    directMessageTitle: "Email",
     directMessageDescription:
       "If your topic is clear, a few lines are enough. I can reply quickly, or continue on LinkedIn when relevant.",
     sendEmail: "Send an email",
     nextLabel: "Next",
-    nextTitle: "You can also review my resume or explore my projects.",
+    nextTitle: "Resume and projects",
     nextDescription:
       "The site presents my background, experience, and projects that illustrate how I analyze, structure, and build.",
     viewProjects: "View my projects"
@@ -238,34 +238,34 @@ const en: Messages = {
     metadataDescription:
       "Academic and operational experience in finance, investment, business operations, and execution.",
     badge: "Experience",
-    heroTitle: "A path built on rigor, data, and execution.",
+    heroTitle: "Professional experience and education",
     heroDescription:
       "My path combines financial engineering studies, quantitative projects, investment analysis, operational responsibilities, and field experience. I aim to build a profile able to analyze, structure, and deliver.",
     featuredBadge: "Key experiences",
-    featuredTitle: "The experiences that shaped my method the most",
+    featuredTitle: "Professional experience",
     featuredDescription:
       "These are the experiences that strengthened my way of working the most: tracking indicators, analyzing a case, coordinating a team, and delivering consistently.",
     learningCardTitle: "What it taught me",
     timelineBadge: "Education and progression",
-    timelineTitle: "The milestones that built my working method",
+    timelineTitle: "Education and certification",
     narrativeBadge: "What this path shows",
-    narrativeTitle: "A coherent progression",
+    narrativeTitle: "Background",
     narrativeParagraph1:
       "When I look at my path, I see clear progression: field work, demanding scientific training, then projects focused on finance, data, and organization. Each step strengthened my method.",
     narrativeParagraph2:
       "This path taught me that strong results depend on a clear framework, high-quality data, execution consistency, and the ability to iterate quickly.",
     developmentBadge: "What I am building",
-    developmentTitle: "A practice-grounded profile",
+    developmentTitle: "Skills",
     developmentParagraph1:
       "These experiences built practical reflexes: frame a need, select the right indicators, and produce outputs that can be checked and improved.",
     developmentParagraph2:
       "My current goal is to apply this method to more complex financial topics with high standards.",
     toolsBadge: "Tools and working methods",
-    toolsTitle: "Tools I use in my projects",
+    toolsTitle: "Tools and technologies",
     toolsDescription:
       "Beyond academic tools, I use development, automation, and workflow structuring tools. They help me accelerate repetitive work, improve analysis reliability, document steps, and deliver cleaner outputs.",
     earlyBadge: "Early experiences",
-    earlyTitle: "Field work first",
+    earlyTitle: "Other experience",
     earlyDescription:
       "These experiences are older but still important. They taught me discipline, consistency, respect for instructions, and execution reliability early on."
   },
@@ -275,7 +275,7 @@ const en: Messages = {
       "Resume of Maxime Farre: financial engineering education, experience, quantitative finance skills, and data tooling.",
     badge: "Resume · Profile · Path",
     heroTitle:
-      "A profile focused on quantitative finance, portfolio analysis, and financial tooling development.",
+      "Curriculum vitae",
     heroDescription:
       "I am an ESILV financial engineering student, strongly interested in markets, asset management, private equity, financial analysis, and quantitative research.",
     downloadCv: "Download resume",
@@ -286,7 +286,7 @@ const en: Messages = {
     pdfBadge: "Resume PDF",
     download: "Download",
     positioningBadge: "Positioning",
-    positioningTitle: "What my profile brings",
+    positioningTitle: "Profile",
     positioningDescription:
       "A strong academic base in finance, real operational experience, and the ability to build actionable tools. I do not stop at analysis: I also focus on producing reliable, testable, and useful outputs.",
     summaryBadge: "Summary",
@@ -323,7 +323,7 @@ const en: Messages = {
       "This page presents a concise version of my path. The PDF version offers a more direct and classic format for recruiters.",
     openPdf: "Open resume PDF",
     ctaBadge: "Go further",
-    ctaTitle: "The resume summarizes. Projects and experience provide depth.",
+    ctaTitle: "Projects and experience",
     ctaDescription:
       "Each project on the site is documented with context, technical choices, limitations, and outcomes. A fuller view than what fits in a one-page resume.",
     viewProjects: "View my projects",

@@ -136,7 +136,7 @@ const fr = {
       "Profil de Maxime Farré : ingénierie financière, analyse de portefeuille, Python, SQL et construction d'outils financiers.",
     badge: "À propos",
     subtitle: "Ingénierie financière · Python · Analyse de portefeuille",
-    title: "Un profil orienté finance quantitative, données et construction d'outils financiers.",
+    title: "À propos",
     intro:
       "Je m'appelle Maxime Farré. Je développe un profil centré sur la finance de marché, l'analyse de portefeuille et les outils data. J'aime cadrer un problème, structurer les données, produire une analyse lisible et construire un support utile à la décision.",
     chips: {
@@ -148,7 +148,7 @@ const fr = {
     qualityParagraph:
       "Au-delà du cadre académique, je cherche à produire des choses concrètes et vérifiables : une base qui tient dans la durée, un dashboard qu'on peut vraiment utiliser, une analyse qu'on peut relire et corriger. La qualité du livrable compte autant que le raisonnement.",
     professionalIdentity: "Identité professionnelle",
-    traitsTitle: "Ce qui me caractérise",
+    traitsTitle: "Compétences et méthodes",
     traits: [
       "Rigueur analytique et goût des sujets exigeants",
       "Python, SQL, Linux et Git utilisés dans mes projets",
@@ -159,31 +159,31 @@ const fr = {
     todayDescription:
       "Je cherche à travailler sur des sujets exigeants en finance, analyse et outils quantitatifs, avec un niveau d'attente élevé sur la rigueur, la précision et la qualité d'exécution.",
     toolsBadge: "Outils maîtrisés",
-    toolsTitle: "Les outils que j'utilise pour analyser et produire",
+    toolsTitle: "Outils",
     toolsDescription:
       "J'utilise les outils comme des supports de fiabilité : mieux collecter les données, réduire les tâches répétitives, suivre des indicateurs et rendre une analyse plus claire. L'objectif est d'améliorer la qualité du raisonnement, pas d'empiler des outils.",
     pillarsBadge: "Trois axes de travail",
-    pillarsTitle: "Finance, data et exécution",
+    pillarsTitle: "Domaines de compétence",
     pillarsDescription:
       "Mon parcours repose sur une base d'ingénierie financière, une pratique technique régulière et une expérience de pilotage réel. Ces trois axes me servent à analyser, construire et livrer.",
     motivationBadge: "Ce qui me motive",
-    motivationTitle: "Finance, données, rigueur",
+    motivationTitle: "Centres d’intérêt",
     motivationParagraph1:
       "Ce qui me motive, c'est travailler sur des sujets où la qualité de l'analyse change vraiment le résultat : pricing, gestion de portefeuille, risque, données financières. Des environnements où on est attendu sur la précision, pas seulement sur l'intention.",
     motivationParagraph2:
       "À terme, je veux construire une expertise solide en gestion d'actifs et analyse quantitative. Je cherche des contextes où la courbe d'apprentissage est raide et où les responsabilités suivent le niveau de travail fourni.",
     sportsBadge: "Sport et mentalité",
-    sportsTitle: "Endurance, discipline et lucidité",
+    sportsTitle: "Sport",
     sportsParagraph1:
       "Le sport occupe une place importante dans mon équilibre. Triathlon, course à pied, cyclisme ou projets en autonomie m'ont appris à préparer un effort, tenir un plan et rester lucide lorsque la fatigue s'installe.",
     sportsParagraph2:
       "J'y retrouve des qualités que j'essaie aussi d'appliquer dans le travail : régularité, patience, résistance à l'effort, gestion de l'incertitude et volonté de progresser sans brûler les étapes.",
     keyNumbersBadge: "Repères clés",
-    keyNumbersTitle: "Quelques éléments concrets",
+    keyNumbersTitle: "Repères",
     summaryBadge: "En bref",
-    summaryTitle: "Mon profil aujourd'hui",
+    summaryTitle: "Profil",
     faqBadge: "FAQ recruteur",
-    faqTitle: "Quelques réponses pour mieux situer mon profil",
+    faqTitle: "Questions fréquentes",
     faqDescription:
       "Cette section précise ma logique de parcours, la place de la technique et le type d'opportunités que je recherche aujourd'hui."
   },
@@ -192,7 +192,7 @@ const fr = {
     metadataDescription:
       "Contacter Maxime Farré pour une opportunité en finance de marché, analyse financière, private equity ou outils quantitatifs.",
     badge: "Contact · Opportunités · Échanges",
-    title: "Échangeons autour de la finance, des données et des idées.",
+    title: "Contact",
     description:
       "Une question, un projet ou un intérêt commun ? Je suis ouvert aux échanges autour de la finance, des données et des outils.",
     writeEmail: "M'écrire par email",
@@ -221,12 +221,12 @@ const fr = {
     },
     open: "Ouvrir",
     directMessageLabel: "Message direct",
-    directMessageTitle: "Le plus simple reste de m'envoyer un email",
+    directMessageTitle: "Écrire par email",
     directMessageDescription:
       "Si votre sujet est clair, quelques lignes suffisent. Je pourrai ensuite répondre rapidement ou poursuivre l'échange sur LinkedIn si cela s'y prête mieux.",
     sendEmail: "Envoyer un email",
     nextLabel: "Suite",
-    nextTitle: "Vous pouvez aussi consulter mon CV ou explorer mes projets.",
+    nextTitle: "CV et projets",
     nextDescription:
       "Le site présente mon parcours, mes expériences et les projets qui illustrent ma manière d'analyser, structurer et construire.",
     viewProjects: "Voir mes projets"
@@ -236,34 +236,34 @@ const fr = {
     metadataDescription:
       "Expériences académiques et opérationnelles en finance, investissement, pilotage d'activité et exécution.",
     badge: "Expériences",
-    heroTitle: "Un parcours construit par la rigueur, les données et l'exécution.",
+    heroTitle: "Parcours professionnel et formation",
     heroDescription:
       "Mon parcours combine formation en ingénierie financière, projets quantitatifs, analyse d'investissement, responsabilités opérationnelles et expériences de terrain. Je cherche à construire un profil capable d'analyser, structurer et livrer.",
     featuredBadge: "Expériences clés",
-    featuredTitle: "Les expériences qui structurent le plus ma méthode",
+    featuredTitle: "Expériences professionnelles",
     featuredDescription:
       "Ce sont les expériences qui ont le plus renforcé ma manière de travailler : suivre des indicateurs, analyser un dossier, organiser une équipe et livrer avec régularité.",
     learningCardTitle: "Ce que cela m'a apporté",
     timelineBadge: "Formation et progression",
-    timelineTitle: "Les étapes qui ont construit ma méthode de travail",
+    timelineTitle: "Formation et certification",
     narrativeBadge: "Ce que raconte ce parcours",
-    narrativeTitle: "Une progression logique",
+    narrativeTitle: "Parcours",
     narrativeParagraph1:
       "Quand je regarde mon parcours, je vois une progression claire : des expériences de terrain, une formation scientifique exigeante, puis des projets orientés finance, données et organisation. Chaque étape a renforcé ma méthode.",
     narrativeParagraph2:
       "Ce chemin m'a appris qu'un bon résultat dépend surtout de la clarté du cadre, de la qualité des données, de la régularité d'exécution et de la capacité à corriger rapidement.",
     developmentBadge: "Ce que j'essaie de développer",
-    developmentTitle: "Un profil ancré dans la pratique",
+    developmentTitle: "Compétences",
     developmentParagraph1:
       "Ces expériences m'ont donné des réflexes concrets : cadrer un besoin, choisir les bons indicateurs, produire quelque chose qu'on peut vérifier et corriger.",
     developmentParagraph2:
       "Ce que je cherche maintenant, c'est appliquer cette méthode à des sujets financiers plus complexes, avec un niveau d'exigence élevé.",
     toolsBadge: "Outils et méthodes de travail",
-    toolsTitle: "Les outils que je mobilise dans mes projets",
+    toolsTitle: "Outils et technologies",
     toolsDescription:
       "Au-delà des outils académiques, j'utilise des outils de développement, d'automatisation et de structuration de workflows. Ils me servent à accélérer les tâches répétitives, fiabiliser les analyses, documenter les étapes et produire des supports plus propres.",
     earlyBadge: "Premières expériences",
-    earlyTitle: "Le terrain avant tout",
+    earlyTitle: "Autres expériences",
     earlyDescription:
       "Ces expériences sont plus anciennes, mais elles comptent. Elles m'ont appris tôt la discipline, la régularité, le respect des consignes et la fiabilité dans l'exécution."
   },
@@ -273,7 +273,7 @@ const fr = {
       "CV de Maxime Farré : formation en ingénierie financière, expériences, compétences en finance quantitative et outils data.",
     badge: "CV · Profil · Parcours",
     heroTitle:
-      "Un profil orienté finance quantitative, analyse de portefeuille et développement d'outils financiers.",
+      "Curriculum vitae",
     heroDescription:
       "Je suis étudiant à l'ESILV en ingénierie financière, avec un intérêt marqué pour les marchés, l'asset management, le private equity, l'analyse financière et la recherche quantitative.",
     downloadCv: "Télécharger le CV",
@@ -284,7 +284,7 @@ const fr = {
     pdfBadge: "CV PDF",
     download: "Télécharger",
     positioningBadge: "Positionnement",
-    positioningTitle: "Ce que mon profil apporte",
+    positioningTitle: "Profil",
     positioningDescription:
       "Une base académique sérieuse en finance, une vraie expérience opérationnelle, et une capacité à construire des outils exploitables. Je ne me limite pas à l'analyse : je cherche aussi à produire des supports fiables, testables et utiles.",
     summaryBadge: "Résumé",
@@ -321,7 +321,7 @@ const fr = {
       "Cette page présente une version synthétique de mon parcours. La version PDF permet d'avoir une lecture plus directe et plus classique pour un recruteur.",
     openPdf: "Ouvrir le CV PDF",
     ctaBadge: "Aller plus loin",
-    ctaTitle: "Le CV résume. Les projets et les expériences détaillent.",
+    ctaTitle: "Projets et parcours",
     ctaDescription:
       "Chaque projet du site est documenté avec son contexte, ses choix techniques, ses limites et ses résultats. Une lecture plus complète que ce que tient un CV d'une page.",
     viewProjects: "Voir mes projets",

@@ -21,7 +21,7 @@ export default function ProjectsPageContent({ projects }: { projects: ProjectSum
       <Container>
         <div className="max-w-3xl">
           <p className="eyebrow">{en ? "PROJECT INDEX" : "INDEX DES PROJETS"}</p>
-          <h1 className="mt-6">{en ? "Ideas, experiments and useful tools." : "Des idées, des expériences et des outils utiles."}</h1>
+          <h1 className="mt-6">{en ? "Projects" : "Projets"}</h1>
           <p className="mt-6 text-lg">
             {en
               ? "Projects at the intersection of investment, data, AI and entrepreneurship."

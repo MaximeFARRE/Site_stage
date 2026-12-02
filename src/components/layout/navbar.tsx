@@ -81,7 +81,7 @@ export default function Navbar() {
                     onClick={() => switchLocale(nextLocale)}
                     className={`rounded-md px-2.5 py-1 text-xs font-semibold transition ${
                       active
-                        ? "bg-[var(--primary)] text-white"
+                        ? "bg-[var(--primary)] text-[var(--primary-foreground)]"
                         : "text-[var(--muted)] hover:text-[var(--foreground)]"
                     }`}
                     aria-label={`${t("language")}: ${nextLocale.toUpperCase()}`}
@@ -126,7 +126,7 @@ export default function Navbar() {
                     onClick={() => switchLocale(nextLocale)}
                     className={`rounded-md border px-3 py-1.5 text-xs font-semibold transition ${
                       active
-                        ? "border-[var(--primary)] bg-[var(--primary)] text-white"
+                        ? "border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)]"
                         : "border-[var(--border)] text-[var(--muted)]"
                     }`}
                   >

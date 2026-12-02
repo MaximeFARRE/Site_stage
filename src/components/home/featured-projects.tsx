@@ -18,7 +18,7 @@ export default function FeaturedProjects() {
         <div className="editorial-heading">
           <div>
             <p className="eyebrow">{en ? "SELECTED WORK" : "PROJETS CHOISIS"}</p>
-            <h2>{en ? <>From question<br />to <em>creation.</em></> : <>De la question<br />à la <em>création.</em></>}</h2>
+            <h2>{en ? "Selected projects" : "Projets sélectionnés"}</h2>
           </div>
           <p>
             {en

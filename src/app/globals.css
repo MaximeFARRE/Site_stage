@@ -2,14 +2,14 @@
 
 /* ─── Palette ─────────────────────────────────────────────── */
 :root {
-  --background: #fafaf6;
-  --foreground: #172b24;
-  --muted: #596b62;
-  --card: #ffffff;
-  --border: #d3ddd4;
-  --primary: #315e4c;
-  --primary-foreground: #ffffff;
-  --secondary: #e9eee7;
+  --background: #101214;
+  --foreground: #f1f1ed;
+  --muted: #b8bdc2;
+  --card: #1c2024;
+  --border: #3e444a;
+  --primary: #ffb04a;
+  --primary-foreground: #111315;
+  --secondary: #252a2e;
 }
 
 /* ─── Base ────────────────────────────────────────────────── */
@@ -126,7 +126,7 @@ a {
 }
 
 .button-primary:hover {
-  background-color: #234b3b;
+  background-color: #ffd084;
   transform: translateY(-1px);
 }
 
@@ -153,12 +153,11 @@ a {
 }
 
 @layer components {
-  .hero-editorial { padding-block: clamp(3.75rem, 7vw, 7rem); background: #f3f3ec; }
+  .hero-editorial { padding-block: clamp(3.75rem, 7vw, 7rem); background: #101214; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: center; }
-  .eyebrow { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .68rem; font-weight: 600; letter-spacing: .14em; color: #355c50; }
-  .hero-copy h1 { font-size: clamp(3.2rem, 6.8vw, 6.5rem); line-height: .98; letter-spacing: -.065em; margin: 2rem 0; max-width: 11ch; }
-  .hero-copy em, .editorial-heading em, .closing-grid em { font-family: Georgia, serif; font-weight: 400; color: #446f5d; }
-  .hero-intro { max-width: 35rem; color: #4d5b55; font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.8; }
+  .eyebrow { font-family: ui-monospace, SFMono-Regular, monospace; font-size: .68rem; font-weight: 600; letter-spacing: .14em; color: #ffb04a; }
+  .hero-copy h1 { font-size: clamp(2.6rem, 4.5vw, 4.5rem); line-height: .98; letter-spacing: -.065em; margin: 2rem 0; max-width: 16ch; }
+  .hero-intro { max-width: 35rem; color: #c3c6c8; font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.8; }
   .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.6rem; margin-top: 2.4rem; }
   .text-link { font-size: .9rem; font-weight: 600; border-bottom: 1px solid currentColor; padding-bottom: .3rem; }
   .hero-project-link {
@@ -170,18 +169,18 @@ a {
   .go-key {
     padding: .35rem .5rem;
     border-radius: .2rem;
-    background: #bbd5bf;
-    color: #172b24;
-    box-shadow: inset 0 -2px #87aa90;
+    background: #69bb70;
+    color: #102015;
+    box-shadow: inset 0 -2px #3e8749;
     font: 700 .68rem ui-monospace, monospace;
     letter-spacing: .06em;
   }
 
   .project-mix {
-    background: #203a33;
-    color: #f4f3e8;
+    background: #191d20;
+    color: #f1f1ed;
     padding: clamp(1.15rem, 3vw, 2rem);
-    border: 1px solid #203a33;
+    border: 1px solid #191d20;
     border-radius: .4rem;
   }
 
@@ -191,7 +190,7 @@ a {
     justify-content: space-between;
     align-items: baseline;
     gap: .55rem 1rem;
-    border-bottom: 1px solid #597468;
+    border-bottom: 1px solid #444b4f;
     padding-bottom: 1rem;
   }
 
@@ -204,7 +203,7 @@ a {
   .project-mix-total, .project-mix-value {
     font: 600 .8rem ui-monospace, monospace;
     font-variant-numeric: tabular-nums;
-    color: #d3e4d7;
+    color: #d7dcde;
   }
 
   .project-mix-bars {
@@ -223,33 +222,33 @@ a {
   }
 
   .project-mix-track {
-    background: repeating-linear-gradient(to right, #5c786b 0 1px, transparent 1px 25%), #2e4a40;
-    border-right: 1px solid #5c786b;
+    background: repeating-linear-gradient(to right, #52595c 0 1px, transparent 1px 25%), #30363a;
+    border-right: 1px solid #52595c;
   }
 
   .project-mix-fill {
     display: block;
     height: .55rem;
-    background: #a6c8ad;
+    background: #ffb04a;
   }
 
   .project-mix-value { text-align: right; }
 
   .project-mix-note {
     padding-top: .9rem;
-    border-top: 1px solid #597468;
-    color: #d3e4d7;
+    border-top: 1px solid #444b4f;
+    color: #d7dcde;
     font-size: .75rem;
     line-height: 1.5;
   }
 
-  .about-strip { background: #e6ebe3; padding: 6rem 0; }
+  .about-strip { background: #1a1e21; padding: 6rem 0; }
   .about-strip-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; }
   .about-strip h2 { font-size: clamp(2rem, 3.4vw, 3.5rem); letter-spacing: -.045em; max-width: 18ch; }
-  .about-strip-grid div p { max-width: 42rem; margin: 1.5rem 0; color: #4d5b55; }
-  .selected-work { background: #fafaf6; }
+  .about-strip-grid div p { max-width: 42rem; margin: 1.5rem 0; color: #c3c6c8; }
+  .selected-work { background: #101214; }
   .editorial-heading { display: flex; align-items: end; justify-content: space-between; gap: 3rem; margin-bottom: 4rem; }
-  .editorial-heading h2, .closing-grid h2 { font-size: clamp(3rem, 5vw, 5rem); line-height: 1.02; letter-spacing: -.055em; margin-top: 1.5rem; }
+  .editorial-heading h2, .closing-grid h2 { font-size: clamp(2rem, 3vw, 3rem); line-height: 1.02; letter-spacing: -.055em; margin-top: 1.5rem; }
   .editorial-heading > p { max-width: 21rem; font-size: .95rem; }
   .work-list { border-block: 1px solid var(--border); }
   .work-list > li + li { border-top: 1px solid var(--border); }
@@ -312,13 +311,13 @@ a {
   }
 
   .work-all { display: inline-block; margin-top: 2rem; }
-  .closing-section { background: #203a33; padding: 6rem 0; color: #f4f3e8; }
-  .closing-section .eyebrow { color: #b4d8b8; }
+  .closing-section { background: #191d20; padding: 6rem 0; color: #f1f1ed; }
+  .closing-section .eyebrow { color: #ffb04a; }
   .closing-grid { display: grid; grid-template-columns: 1fr .45fr; align-items: end; gap: 3rem; }
-  .closing-grid h2 { color: #f4f3e8; }.closing-grid em { color: #a8c9ae; }.closing-grid p { color: #c5d0c7; margin-bottom: 1.5rem; }
+  .closing-grid h2 { color: #f1f1ed; }.closing-grid p { color: #c3c6c8; margin-bottom: 1.5rem; }
   @media (max-width: 767px) {
     .hero-grid, .about-strip-grid, .closing-grid { grid-template-columns: minmax(0, 1fr); }
-    .hero-copy h1 { font-size: clamp(2.6rem, 9.5vw, 3.75rem); }
+    .hero-copy h1 { font-size: clamp(2.35rem, 8vw, 3.5rem); }
     .editorial-heading { align-items: start; flex-direction: column; }
     .work-row { grid-template-columns: minmax(0, 1fr) auto; gap: .6rem 1rem; padding: 1.2rem .65rem; }
     .work-row p { grid-column: 1; }

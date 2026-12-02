@@ -221,11 +221,11 @@ export default async function CvPage({ params }: CvLocalePageProps) {
           </div>
         </section>
 
-        <section className="card bg-[var(--foreground)] text-[var(--background)]">
+        <section className="card bg-[var(--secondary)] text-[var(--foreground)]">
           <div className="space-y-5">
-            <p className="text-sm font-medium uppercase tracking-[0.18em] text-[var(--background)]/70">{t("ctaBadge")}</p>
-            <h2 className="max-w-3xl text-[var(--background)] text-3xl font-semibold md:text-4xl">{t("ctaTitle")}</h2>
-            <p className="max-w-2xl text-sm leading-7 text-[var(--background)]/75 md:text-base">{t("ctaDescription")}</p>
+            <p className="text-sm font-medium uppercase tracking-[0.18em] text-[var(--foreground)]/70">{t("ctaBadge")}</p>
+            <h2 className="max-w-3xl text-[var(--foreground)] text-3xl font-semibold md:text-4xl">{t("ctaTitle")}</h2>
+            <p className="max-w-2xl text-sm leading-7 text-[var(--foreground)]/75 md:text-base">{t("ctaDescription")}</p>
 
             <div className="flex flex-wrap gap-3">
               <Link
@@ -237,7 +237,7 @@ export default async function CvPage({ params }: CvLocalePageProps) {
 
               <Link
                 href="/experiences"
-                className="rounded-full border border-[var(--background)]/20 px-5 py-3 text-sm font-medium text-[var(--background)] transition hover:bg-[var(--background)]/10"
+                className="rounded-full border border-[var(--foreground)]/20 px-5 py-3 text-sm font-medium text-[var(--foreground)] transition hover:bg-[var(--foreground)]/10"
               >
                 {t("viewExperiences")}
               </Link>

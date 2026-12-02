@@ -13,11 +13,11 @@ export default function Hero() {
         <div className="hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">{en ? "FINANCE / DATA / BUILDING" : "FINANCE / DONNÉES / CRÉATION"}</p>
-            <h1>{en ? <>Ideas are only the <em>beginning.</em></> : <>Les idées ne sont que le <em>début.</em></>}</h1>
+            <h1>{en ? "Finance, data and technology" : "Finance, données et technologie"}</h1>
             <p className="hero-intro">
               {en
-                ? "I’m Maxime Farré, a financial engineering student and entrepreneur. I explore investment, data and AI by building tools that turn questions into practical work."
-                : "Je suis Maxime Farré, étudiant en ingénierie financière et entrepreneur. J’explore l’investissement, les données et l’IA en construisant des outils qui donnent forme aux questions que je me pose."}
+                ? "I’m Maxime Farré, a financial engineering student and entrepreneur. My interests include asset management, quantitative research and financial data."
+                : "Je suis Maxime Farré, étudiant en ingénierie financière et entrepreneur. Je m’intéresse à la gestion d’actifs, à la recherche quantitative et aux données financières."}
             </p>
             <div className="hero-actions">
               <Link href="/projects" className="button-primary hero-project-link">
