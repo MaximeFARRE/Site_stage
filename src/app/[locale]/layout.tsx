@@ -10,6 +10,7 @@ import { notFound } from "next/navigation";
 
 import Footer from "@/components/layout/footer";
 import Navbar from "@/components/layout/navbar";
+import MarketClockBar from "@/components/ui/market-clock-bar";
 import { routing, type Locale } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin"], display: "swap" });
@@ -45,6 +46,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
     <body className={`${inter.className} min-h-screen bg-[var(--background)] text-[var(--foreground)] antialiased`}>
     <NextIntlClientProvider locale={locale as Locale} messages={messages}>
       <div className="flex min-h-screen flex-col">
+        <MarketClockBar />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

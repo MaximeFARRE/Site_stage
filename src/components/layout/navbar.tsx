@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 
 import Container from "./container";
+import CommandPalette from "@/components/ui/command-palette";
 import { personalInfo } from "@/data/personal-info";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { type Locale, routing } from "@/i18n/routing";
@@ -34,22 +35,26 @@ export default function Navbar() {
         <div className="flex h-16 items-center justify-between">
           <Link
             href="/"
-            className="text-base font-semibold tracking-tight text-[var(--foreground)] transition hover:opacity-70"
+            className="inline-flex items-center gap-2.5 text-base font-semibold tracking-tight text-[var(--foreground)] transition hover:opacity-80"
             onClick={() => setIsOpen(false)}
             aria-label={t("brandAriaLabel")}
           >
-            {personalInfo.fullName}
+            <span>{personalInfo.fullName}</span>
+            <span className="ticker-pill">MFAR FP</span>
           </Link>
 
-          <button
-            type="button"
-            aria-label={isOpen ? t("closeMenu") : t("openMenu")}
-            aria-expanded={isOpen}
-            className="rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm font-medium text-[var(--foreground)] transition hover:bg-[var(--secondary)] md:hidden"
-            onClick={() => setIsOpen((value) => !value)}
-          >
-            {t("menu")}
-          </button>
+          <div className="flex items-center gap-2 md:hidden">
+            <CommandPalette />
+            <button
+              type="button"
+              aria-label={isOpen ? t("closeMenu") : t("openMenu")}
+              aria-expanded={isOpen}
+              className="rounded-lg border border-[var(--border)] px-3 py-1.5 text-sm font-medium text-[var(--foreground)] transition hover:bg-[var(--secondary)]"
+              onClick={() => setIsOpen((value) => !value)}
+            >
+              {t("menu")}
+            </button>
+          </div>
 
           <div className="hidden items-center gap-3 md:flex">
             <nav className="flex items-center gap-1">
@@ -71,6 +76,8 @@ export default function Navbar() {
                 );
               })}
             </nav>
+
+            <CommandPalette />
 
             <div className="flex items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--card)] p-1">
               {routing.locales.map((nextLocale) => {
