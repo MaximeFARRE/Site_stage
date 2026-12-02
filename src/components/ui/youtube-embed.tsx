@@ -1,5 +1,6 @@
 "use client";
 
+import { useLocale } from "next-intl";
 import { useState } from "react";
 
 type YoutubeEmbedProps = {
@@ -13,6 +14,7 @@ function extractYoutubeId(url: string): string | null {
 }
 
 export default function YoutubeEmbed({ url, title }: YoutubeEmbedProps) {
+  const locale = useLocale();
   const [playing, setPlaying] = useState(false);
   const id = extractYoutubeId(url);
 
@@ -41,7 +43,7 @@ export default function YoutubeEmbed({ url, title }: YoutubeEmbedProps) {
     <button
       type="button"
       onClick={() => setPlaying(true)}
-      aria-label={`Lire la vidéo : ${title}`}
+      aria-label={locale === "en" ? `Play video: ${title}` : `Lire la vidéo : ${title}`}
       className="group relative block w-full overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card)]"
     >
       {/* Miniature YouTube */}
@@ -49,7 +51,7 @@ export default function YoutubeEmbed({ url, title }: YoutubeEmbedProps) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={thumbnail}
-          alt={`Aperçu vidéo : ${title}`}
+          alt=""
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
         />
       </div>

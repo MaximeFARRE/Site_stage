@@ -1,10 +1,25 @@
-﻿import { hasLocale, NextIntlClientProvider } from "next-intl";
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import "../globals.css";
+import { getPersonalInfo } from "@/data/personal-info";
+import { siteUrl } from "@/lib/seo";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
 import Footer from "@/components/layout/footer";
 import Navbar from "@/components/layout/navbar";
 import { routing, type Locale } from "@/i18n/routing";
+
+const inter = Inter({ subsets: ["latin"], display: "swap" });
+
+export async function generateMetadata({ params }: LocaleLayoutProps): Promise<Metadata> {
+  const { locale: candidate } = await params;
+  const locale = hasLocale(routing.locales, candidate) ? candidate : routing.defaultLocale;
+  const info = getPersonalInfo(locale);
+  return { metadataBase: new URL(siteUrl), title: { default: `${info.fullName} | Finance & Technology`, template: `%s | ${info.fullName}` }, description: info.shortBio };
+}
 
 type LocaleLayoutProps = {
   children: React.ReactNode;
@@ -26,6 +41,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const messages = await getMessages();
 
   return (
+    <html lang={locale}>
+    <body className={`${inter.className} min-h-screen bg-[#F8F9FB] text-gray-900 antialiased`}>
     <NextIntlClientProvider locale={locale as Locale} messages={messages}>
       <div className="flex min-h-screen flex-col">
         <Navbar />
@@ -33,5 +50,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         <Footer />
       </div>
     </NextIntlClientProvider>
+    <Analytics />
+    </body>
+    </html>
   );
 }

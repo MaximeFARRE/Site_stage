@@ -1,4 +1,6 @@
-﻿import type { Metadata } from "next";
+import Container from "@/components/layout/container";
+import { socialLinks } from "@/data/social-links";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import { getCvHighlights } from "@/data/cv";
@@ -37,8 +39,8 @@ export default async function CvPage({ params }: CvLocalePageProps) {
   const cvSkills = getCvSkills(locale);
 
   return (
-    <main className="section">
-      <div className="container-custom space-y-16">
+    <div className="section">
+      <Container className="space-y-16">
         <section className="grid gap-8 lg:grid-cols-[1.3fr_0.7fr] lg:items-start">
           <div className="space-y-6">
             <div className="inline-flex w-fit items-center rounded-full border border-[var(--border)] bg-[var(--card)] px-4 py-2 text-sm text-[var(--muted)]">
@@ -99,6 +101,7 @@ export default async function CvPage({ params }: CvLocalePageProps) {
           </div>
           <div className="overflow-hidden rounded-2xl border border-[var(--border)]">
             <embed src="/files/cv_maxime_farre.pdf" type="application/pdf" className="h-[70vh] min-h-[480px] w-full md:h-[900px]" />
+            <p className="p-4 text-sm"><a href={socialLinks.cv} target="_blank" rel="noreferrer" className="text-[var(--primary)] underline">{t("openPdf")}</a></p>
           </div>
         </section>
 
@@ -221,7 +224,7 @@ export default async function CvPage({ params }: CvLocalePageProps) {
         <section className="card bg-[var(--foreground)] text-[var(--background)]">
           <div className="space-y-5">
             <p className="text-sm font-medium uppercase tracking-[0.18em] text-[var(--background)]/70">{t("ctaBadge")}</p>
-            <h2 className="max-w-3xl text-3xl font-semibold md:text-4xl">{t("ctaTitle")}</h2>
+            <h2 className="max-w-3xl text-[var(--background)] text-3xl font-semibold md:text-4xl">{t("ctaTitle")}</h2>
             <p className="max-w-2xl text-sm leading-7 text-[var(--background)]/75 md:text-base">{t("ctaDescription")}</p>
 
             <div className="flex flex-wrap gap-3">
@@ -241,7 +244,7 @@ export default async function CvPage({ params }: CvLocalePageProps) {
             </div>
           </div>
         </section>
-      </div>
-    </main>
+      </Container>
+    </div>
   );
 }

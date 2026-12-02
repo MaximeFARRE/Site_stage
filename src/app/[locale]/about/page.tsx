@@ -1,15 +1,10 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import Container from "@/components/layout/container";
-import {
-  aboutFaqItems,
-  aboutHighlights,
-  aboutKeyNumbers,
-  aboutPillars
-} from "@/data/about";
+import { getAboutContent } from "@/data/about";
 import { getPersonalInfo } from "@/data/personal-info";
-import { aboutToolsGroups } from "@/data/skills";
+import { getAboutToolsGroups } from "@/data/skills";
 import { resolveLocale } from "@/lib/locale";
 import { getPageAlternates } from "@/lib/seo";
 
@@ -35,10 +30,12 @@ export default async function AboutPage({ params }: AboutPageProps) {
   const t = await getTranslations({ locale, namespace: "AboutPage" });
   const traits = t.raw("traits") as string[];
   const personalInfo = getPersonalInfo(locale);
+  const { pillars: aboutPillars, numbers: aboutKeyNumbers, highlights: aboutHighlights, faq: aboutFaqItems } = getAboutContent(locale);
+  const aboutToolsGroups = getAboutToolsGroups(locale);
 
   return (
     <section className="section">
-      <Container className="container-custom max-w-6xl">
+      <Container>
         <div className="space-y-20">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
             <div className="space-y-6">

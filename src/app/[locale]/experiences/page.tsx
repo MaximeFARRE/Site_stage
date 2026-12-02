@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import Container from "@/components/layout/container";
@@ -39,7 +39,7 @@ export default async function ExperiencesPage({ params }: ExperiencesLocalePageP
 
   return (
     <section className="section">
-      <Container className="container-custom max-w-6xl">
+      <Container>
         <div className="space-y-20">
           <div className="max-w-4xl space-y-6">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[var(--primary)]">{t("badge")}</p>

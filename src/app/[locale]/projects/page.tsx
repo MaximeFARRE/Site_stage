@@ -1,6 +1,8 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
+import { projects, sortProjectsForDisplay, projectCategories } from "@/data/projects";
+import { localizeProject } from "@/data/project-i18n";
 import ProjectsPageContent from "@/components/projects/projects-page-content";
 import { getPageAlternates } from "@/lib/seo";
 import { resolveLocale } from "@/lib/locale";
@@ -21,6 +23,11 @@ export async function generateMetadata({ params }: ProjectsPageProps): Promise<M
   };
 }
 
-export default function ProjectsPage() {
-  return <ProjectsPageContent />;
+export default async function ProjectsPage({ params }: ProjectsPageProps) {
+  const locale = resolveLocale((await params).locale);
+  const summaries = sortProjectsForDisplay(projects).map((source) => {
+    const { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes } = localizeProject(source, locale);
+    return { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes: outcomes.slice(0, 1), categories: projectCategories[slug] ?? [] };
+  });
+  return <ProjectsPageContent projects={summaries} />;
 }

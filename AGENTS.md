@@ -1,87 +1,13 @@
+# Site carrière
 
-```md
-# AGENTS.md
+Construire un site simple, élégant, crédible et responsive pour des recruteurs en finance, entrepreneuriat et technologie.
 
-## Mission
-Construire un site carrière simple, élégant et crédible.
+Les routes canoniques sont `/fr` et `/en`, avec `/about`, `/projects`, `/projects/[slug]`, `/experiences`, `/cv` et `/contact`. Les anciennes routes `/a-propos` et `/projets` sont des redirections permanentes. Ne pas ajouter de blog, base de données, CMS, authentification ou API complexe.
 
-Le site doit convaincre des recruteurs en finance, entrepreneuriat et tech.
+Le contenu éditorial est dans `src/data/` et les textes d’interface localisés dans `src/messages/`. Garder les versions française et anglaise cohérentes. Les données des projets sont dans `projects.ts` et `project-i18n.ts` ; les catégories explicites sont associées aux slugs dans `projects.ts`.
 
-## Pages autorisées
+Privilégier du code simple, les composants réutilisables existants et peu de dépendances ou d’animations. Chaque projet présente son titre, sa description, ses technologies et ses résultats ; documenter les enseignements lorsque disponibles.
 
-```text
-/
-a-propos
-projets
-projets/[slug]
-experiences
-cv
-contact
+Style : Inter, espace généreux, accent `#1D4ED8`, texte `#111827`, fond `#F8F9FB`. Garder une présentation cohérente sur mobile et ordinateur.
 
-Architecture :
-src/
-├── app/
-├── components/
-├── data/
-├── lib/
-├── types/
-└── styles/
-
-Données : 
-src/data/
-├── personal-info.ts
-├── navigation.ts
-├── projects.ts
-├── experiences.ts
-├── skills.ts
-└── social-links.ts
-
-Tout le contenu doit être centralisé ici.
-
-Workflow
-créer les données
-créer les composants de base
-créer les pages
-connecter les données
-améliorer le style
-Règles
-code simple
-composants réutilisables
-même style partout
-responsive obligatoire
-pas de complexité inutile
-Interdictions
-base de données
-CMS
-API complexe
-authentification
-trop de dépendances
-trop d’animations
-
-Style
-minimaliste
-beaucoup d’espace
-couleur accent : bleu (#1D4ED8)
-texte : gris foncé (#111827)
-fond : blanc cassé (#F8F9FB)
-Typographie : Inter
-Composants
-Header
-Footer
-Card
-Button
-Section
-Layout
-Projets
-Chaque projet doit contenir :
-titre
-description
-technologies
-résultats
-Ce que j’ai appris
-Livrables
-code complet
-README.md
-instructions de déploiement
-```
-26E4-0DA3
+Vérifier les changements avec les contrôles adaptés : `npm run lint`, `npx tsc --noEmit`, `npm run build`. Le build inclut `npm run check:data`. Préserver les données personnelles et les modifications sans rapport. Ne créer un commit que sur demande, jamais directement sur `main`.

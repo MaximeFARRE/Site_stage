@@ -1,56 +1,33 @@
-﻿"use client";
+"use client";
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 
 import Container from "@/components/layout/container";
-import { localizeProject } from "@/data/project-i18n";
-import { projects, sortProjectsForDisplay } from "@/data/projects";
+import type { ProjectCategory, ProjectSummary } from "@/data/project-summary";
 import { Link } from "@/i18n/navigation";
-import { type Locale } from "@/i18n/routing";
 
-type CategoryId = "all" | "finance" | "data" | "automation" | "operations";
+type CategoryId = "all" | ProjectCategory;
 
-const categories: Array<{ id: CategoryId; matches: string[] }> = [
-  { id: "all", matches: [] },
-  { id: "finance", matches: ["finance"] },
-  { id: "data", matches: ["data"] },
-  { id: "automation", matches: ["automatisation", "automation"] },
-  { id: "operations", matches: ["pilotage", "operations", "operation"] }
+const categories: Array<{ id: CategoryId }> = [
+  { id: "all" }, { id: "finance" }, { id: "data" },
+  { id: "automation" }, { id: "operations" }
 ];
 
-export default function ProjectsPageContent() {
-  const locale = useLocale() as Locale;
+export default function ProjectsPageContent({ projects }: { projects: ProjectSummary[] }) {
   const t = useTranslations("ProjectsPage");
   const [activeCategory, setActiveCategory] = useState<CategoryId>("all");
-
-  const localizedProjects = useMemo(
-    () => sortProjectsForDisplay(projects).map((project) => localizeProject(project, locale)),
-    [locale]
+  const filteredProjects = useMemo(
+    () => activeCategory === "all" ? projects : projects.filter((project) => project.categories.includes(activeCategory)),
+    [activeCategory, projects]
   );
-
-  const filteredProjects = useMemo(() => {
-    if (activeCategory === "all") {
-      return localizedProjects;
-    }
-
-    const currentCategory = categories.find((category) => category.id === activeCategory);
-    if (!currentCategory) {
-      return localizedProjects;
-    }
-
-    return localizedProjects.filter((project) => {
-      const normalizedCategory = project.category.toLowerCase();
-      return currentCategory.matches.some((term) => normalizedCategory.includes(term));
-    });
-  }, [activeCategory, localizedProjects]);
 
   const featuredProjects = filteredProjects.filter((project) => project.featured);
 
   return (
     <section className="section">
-      <Container className="container-custom max-w-6xl">
+      <Container>
         <div className="space-y-20">
           <div className="max-w-4xl space-y-6">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-[var(--primary)]">{t("badge")}</p>
@@ -67,6 +44,7 @@ export default function ProjectsPageContent() {
                   type="button"
                   key={category.id}
                   onClick={() => setActiveCategory(category.id)}
+                  aria-pressed={activeCategory === category.id}
                   className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
                     activeCategory === category.id
                       ? "border-[var(--primary)] bg-[var(--primary)] text-white"
@@ -92,7 +70,7 @@ export default function ProjectsPageContent() {
                     <Image
                       src={project.image}
                       alt={`${project.title} - project preview`}
-                      fill
+                      fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px"
                       className="object-cover transition-transform duration-500 hover:scale-[1.03]"
                     />
 
@@ -163,7 +141,7 @@ export default function ProjectsPageContent() {
                     <Image
                       src={project.image}
                       alt={`${project.title} - project preview`}
-                      fill
+                      fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px"
                       className="object-cover transition-transform duration-500 hover:scale-[1.03]"
                     />
                   </div>

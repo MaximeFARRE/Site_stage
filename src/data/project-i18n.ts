@@ -2,26 +2,12 @@ import type { Locale } from "@/i18n/routing";
 
 import type { Project } from "./projects";
 
-type ProjectTranslation = Partial<
-  Pick<
-    Project,
-    | "title"
-    | "category"
-    | "shortDescription"
-    | "longDescription"
-    | "technologies"
-    | "whatItShows"
-    | "context"
-    | "objective"
-    | "role"
-    | "challenges"
-    | "outcomes"
-    | "links"
-    | "deepDive"
-  >
->;
+type ProjectTranslation = Pick<Project,
+  "title" | "category" | "shortDescription" | "longDescription" | "whatItShows" |
+  "context" | "objective" | "role" | "challenges" | "outcomes"
+> & Partial<Pick<Project, "technologies" | "links" | "deepDive">>;
 
-const projectTranslationsEn: Record<string, ProjectTranslation> = {
+export const projectTranslationsEn: Record<string, ProjectTranslation> = {
   sporttrack: {
     title: "SportTrack",
     category: "Sports SaaS · Next.js · Supabase · Data",
@@ -1161,12 +1147,12 @@ const projectTranslationsEn: Record<string, ProjectTranslation> = {
       ],
       gallery: [
         {
-          src: "/images/projects/projection_montecarlo.png",
+          src: "/images/projects/projet_ml_pipeline.png",
           alt: "Machine-learning pipeline used to compare portfolio strategies",
           caption: "Synthetic view of the ML pipeline and the compared strategy curves."
         },
         {
-          src: "/images/projects/backtest_5ans.png",
+          src: "/images/projects/projet_ml_random_forest.png",
           alt: "Random Forest compared with baselines on the test period",
           caption: "Visual comparison of the Random Forest model against the financial baselines."
         }

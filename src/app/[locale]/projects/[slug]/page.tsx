@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
@@ -78,7 +78,7 @@ export default async function LocalizedProjectDetailPage({ params }: LocalizedPr
 
   return (
     <section className="section">
-      <Container className="container-custom max-w-6xl">
+      <Container>
         <div className="space-y-20">
           <div className="space-y-8">
             <Link
@@ -120,7 +120,7 @@ export default async function LocalizedProjectDetailPage({ params }: LocalizedPr
               <div className="space-y-5">
                 <div className="overflow-hidden rounded-[28px] border border-[var(--border)] bg-[var(--card)]">
                   <div className="relative aspect-[4/3]">
-                    <Image src={project.image} alt={`${project.title} - detailed view`} fill className="object-cover" priority />
+                    <Image src={project.image} alt={`${project.title} - detailed view`} fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px" className="object-cover" priority />
                   </div>
                 </div>
 
@@ -136,7 +136,7 @@ export default async function LocalizedProjectDetailPage({ params }: LocalizedPr
 
                     <div className="mt-4 flex flex-wrap gap-3">
                       {project.links.map((link) =>
-                        link.href.startsWith("/") ? (
+                        link.href.startsWith("/") && !link.href.startsWith("/images/") && !link.href.startsWith("/files/") ? (
                           <Link key={link.href} href={normalizeInternalHref(link.href)} className="button-secondary">
                             {link.label}
                           </Link>
@@ -233,7 +233,7 @@ export default async function LocalizedProjectDetailPage({ params }: LocalizedPr
                     {deepDive.gallery.map((item) => (
                       <article key={item.src} className="overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--card)]">
                         <div className="relative aspect-[16/10]">
-                          <Image src={item.src} alt={item.alt} fill className="object-cover" />
+                          <Image src={item.src} alt={item.alt} fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px" className="object-cover" />
                         </div>
                         <p className="px-5 py-4 text-sm leading-7 text-[var(--muted)]">{item.caption}</p>
                       </article>
@@ -395,7 +395,7 @@ export default async function LocalizedProjectDetailPage({ params }: LocalizedPr
                       <Image
                         src={item.image}
                         alt={`${item.title} - project preview`}
-                        fill
+                        fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px"
                         className="object-cover transition-transform duration-500 hover:scale-[1.03]"
                       />
                     </div>

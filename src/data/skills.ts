@@ -142,3 +142,11 @@ export function getWorkflowTools(locale: Locale): string[] {
 export function getCvSkills(locale: Locale): SkillGroup[] {
   return locale === "en" ? cvSkillsEn : cvSkillsFr;
 }
+
+export function getAboutToolsGroups(locale: Locale): SkillGroup[] {
+  if (locale === "fr") return aboutToolsGroups;
+  return aboutToolsGroups.map((group, index) => ({
+    title: ["Finance & analysis", "Development", "Automation & productivity", "Execution & workflows"][index],
+    items: group.items.map((item) => item === "outils no-code / low-code" ? "no-code / low-code tools" : item)
+  }));
+}

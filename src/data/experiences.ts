@@ -1,4 +1,4 @@
-﻿import type { Locale } from "@/i18n/routing";
+import type { Locale } from "@/i18n/routing";
 
 export type FeaturedExperience = {
   period: string;
@@ -232,7 +232,7 @@ const earlyExperiencesEn: TimelineExperience[] = [
 
 const cvExperiencesFr: CvExperience[] = [
   {
-    period: "2022 - Aujourd’hui",
+    period: "2023 - Aujourd’hui",
     title: "Président · Occifloc",
     description:
       "Développement d’une activité de personnalisation textile, gestion du budget, suivi des marges, pilotage de la trésorerie, mise en place de KPI financiers et amélioration des process."
@@ -253,7 +253,7 @@ const cvExperiencesFr: CvExperience[] = [
 
 const cvExperiencesEn: CvExperience[] = [
   {
-    period: "2022 - Present",
+    period: "2023 - Present",
     title: "President · Occifloc",
     description:
       "Built and managed a textile customization activity, including budget ownership, margin tracking, cash management, financial KPI setup, and process improvements."

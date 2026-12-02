@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 
 import Container from "@/components/layout/container";
@@ -62,8 +62,8 @@ export default function Hero() {
             <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--secondary)]">
               <Image
                 src="/images/profile/photo de profil.jpeg"
-                alt={`Portrait de ${personalInfo.fullName}`}
-                fill
+                alt={locale === "en" ? `Portrait of ${personalInfo.fullName}` : `Portrait de ${personalInfo.fullName}`}
+                fill sizes="(max-width: 1024px) 100vw, 320px"
                 className="object-cover"
                 priority
               />

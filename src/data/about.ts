@@ -1,4 +1,5 @@
-import { personalInfo } from "./personal-info";
+import { getPersonalInfo, personalInfo } from "./personal-info";
+import { projects } from "./projects";
 
 export type AboutPillar = {
   title: string;
@@ -49,8 +50,8 @@ export const aboutKeyNumbers: KeyNumber[] = [
     label: "Chiffre d’affaires atteint en 2025",
   },
   {
-    value: "5",
-    label: "Projets financiers détaillés",
+    value: String(projects.length),
+    label: "Projets présentés",
   },
   {
     value: "2",
@@ -108,3 +109,34 @@ export const aboutFaqItems: FaqItem[] = [
       "Je recherche un stage ou une opportunité en finance de marché, asset management, private equity, analyse financière ou recherche quantitative, avec des sujets concrets et une vraie exigence sur la qualité du travail.",
   },
 ];
+
+export function getAboutContent(locale: import("@/i18n/routing").Locale) {
+  const info = getPersonalInfo(locale);
+  if (locale === "fr") return { pillars: aboutPillars, numbers: aboutKeyNumbers, highlights: aboutHighlights, faq: aboutFaqItems };
+  return {
+    pillars: [
+      { title: "Finance", description: "I work on financial markets, company analysis and portfolio monitoring, with particular attention to data, risk metrics and performance." },
+      { title: "Operations", description: "Through Occifloc, I have learned to monitor margins and cash flow, prioritize orders and make decisions under cost, time and quality constraints." },
+      { title: "Technology", description: "I use Python, SQL, Linux, Git and Streamlit to structure data, automate tasks, build dashboards and make analysis more useful." }
+    ],
+    numbers: [
+      { value: "2023", label: "Occifloc founded" },
+      { value: "€35k", label: "Revenue achieved in 2025" },
+      { value: String(projects.length), label: "Projects presented" },
+      { value: "2", label: "Areas of focus: analysis and operations" }
+    ],
+    highlights: [
+      { label: "Education", value: info.school, detail: info.degree },
+      { label: "Location", value: info.location, detail: "Available for finance and analysis opportunities" },
+      { label: "Current goal", value: info.currentGoal, detail: "Looking for experiences with a steep learning curve" },
+      { label: "Long-term direction", value: info.longTermGoal, detail: "Deepen my knowledge of quantitative finance, markets and financial tools" }
+    ],
+    faq: [
+      { question: "Why finance?", answer: "Finance requires reasoning with imperfect data, comparing scenarios and understanding the relationship between risk, return and value. Analysis must be clear, verifiable and useful for decisions." },
+      { question: "Why start a business while studying?", answer: "Occifloc has given me practical management experience: pricing, margins, cash flow, production, customer relationships and trade-offs. It complements my studies with real responsibility." },
+      { question: "What makes your profile different?", answer: "I combine financial engineering with practical experience in Python, SQL, Linux, Streamlit, Bloomberg Terminal and monitoring tools. I aim to produce sound analysis and useful tools for others." },
+      { question: "What role does technology play in your work?", answer: "Technology makes work more reliable: automating data extraction, structuring databases, backtesting ideas, building dashboards and reducing repetitive tasks." },
+      { question: "What are you looking for today?", answer: "I am looking for an internship or opportunity in financial markets, asset management, private equity, financial analysis or quantitative research, with concrete work and high standards." }
+    ]
+  };
+}

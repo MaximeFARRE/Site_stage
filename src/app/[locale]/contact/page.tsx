@@ -1,4 +1,6 @@
-﻿import type { Metadata } from "next";
+import Container from "@/components/layout/container";
+import { socialLinks } from "@/data/social-links";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import { contactMethods } from "@/data/contact";
@@ -9,12 +11,6 @@ import { getPageAlternates } from "@/lib/seo";
 
 type ContactPageProps = {
   params: Promise<{ locale: string }>;
-};
-
-const methodTranslationKeys: Record<string, "emailDescription" | "linkedinDescription" | "githubDescription"> = {
-  Email: "emailDescription",
-  LinkedIn: "linkedinDescription",
-  GitHub: "githubDescription"
 };
 
 export async function generateMetadata({ params }: ContactPageProps): Promise<Metadata> {
@@ -35,8 +31,8 @@ export default async function ContactPage({ params }: ContactPageProps) {
   const t = await getTranslations({ locale, namespace: "ContactPage" });
 
   return (
-    <main className="section">
-      <div className="container-custom space-y-16">
+    <div className="section">
+      <Container className="space-y-16">
         <section className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
           <div className="space-y-6">
             <div className="inline-flex w-fit items-center rounded-full border border-[var(--border)] bg-[var(--card)] px-4 py-2 text-sm text-[var(--muted)]">
@@ -52,7 +48,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <a href="mailto:maxime.farre8@gmail.com" className="button-primary">
+              <a href={`mailto:${socialLinks.email}`} className="button-primary">
                 {t("writeEmail")}
               </a>
 
@@ -113,7 +109,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
                   </div>
 
                   <p className="text-sm leading-7 text-[var(--muted)]">
-                    {t(`methods.${methodTranslationKeys[method.title]}`)}
+                    {method.description[locale]}
                   </p>
 
                   <span className="inline-flex text-sm font-medium text-[var(--primary)]">{t("open")}</span>
@@ -131,7 +127,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
               <p className="max-w-2xl text-sm leading-7 text-[var(--muted)] md:text-base">{t("directMessageDescription")}</p>
             </div>
 
-            <a href="mailto:maxime.farre8@gmail.com" className="button-primary">
+            <a href={`mailto:${socialLinks.email}`} className="button-primary">
               {t("sendEmail")}
             </a>
           </div>
@@ -140,7 +136,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
         <section className="card bg-[var(--foreground)] text-[var(--background)]">
           <div className="space-y-5">
             <p className="text-sm font-medium uppercase tracking-[0.18em] text-[var(--background)]/70">{t("nextLabel")}</p>
-            <h2 className="max-w-3xl text-3xl font-semibold md:text-4xl">{t("nextTitle")}</h2>
+            <h2 className="max-w-3xl text-[var(--background)] text-3xl font-semibold md:text-4xl">{t("nextTitle")}</h2>
             <p className="max-w-2xl text-sm leading-7 text-[var(--background)]/75 md:text-base">{t("nextDescription")}</p>
 
             <div className="flex flex-wrap gap-3">
@@ -162,7 +158,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
             </div>
           </div>
         </section>
-      </div>
-    </main>
+      </Container>
+    </div>
   );
 }

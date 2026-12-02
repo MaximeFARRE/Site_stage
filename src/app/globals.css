@@ -13,6 +13,7 @@
 }
 
 /* ─── Base ────────────────────────────────────────────────── */
+@layer base {
 *,
 *::before,
 *::after {
@@ -72,6 +73,9 @@ a {
   transition: color 0.15s ease;
 }
 
+}
+
+@layer components {
 /* ─── Utility classes ─────────────────────────────────────── */
 
 .container-custom {
@@ -144,4 +148,6 @@ a {
 .button-secondary:hover {
   background-color: var(--secondary);
   border-color: #d1d5db;
+}
+
 }

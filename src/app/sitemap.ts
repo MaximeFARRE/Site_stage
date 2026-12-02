@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 import { routing } from "@/i18n/routing";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://maxime-farre.vercel.app";
+import { siteUrl as baseUrl } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutePaths = ["", "/about", "/projects", "/experiences", "/cv", "/contact"];
@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = routing.locales.flatMap((locale) =>
     staticRoutePaths.map((route) => ({
       url: `${baseUrl}/${locale}${route}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: route === "" ? 1 : 0.8,
     })),
@@ -20,7 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const projectRoutes = routing.locales.flatMap((locale) =>
     projects.map((project) => ({
       url: `${baseUrl}/${locale}/projects/${project.slug}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),

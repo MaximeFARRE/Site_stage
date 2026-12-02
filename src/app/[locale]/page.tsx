@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import FeaturedProjects from "@/components/home/featured-projects";
@@ -103,14 +103,14 @@ export default async function HomePage({ params }: HomePageProps) {
               <Link
                 href="/contact"
                 locale={locale as Locale}
-                className="button-primary bg-white !text-[var(--foreground)] hover:bg-white/90"
+                className="button-primary bg-white text-[var(--foreground)] hover:bg-white/90"
               >
                 {t("ctaContact")}
               </Link>
               <Link
                 href="/about"
                 locale={locale as Locale}
-                className="button-secondary !border-white/20 !text-white hover:!bg-white/10"
+                className="button-secondary border-white/20 text-white hover:bg-white/10"
               >
                 {t("ctaAbout")}
               </Link>

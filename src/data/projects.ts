@@ -1,3 +1,17 @@
+export type ProjectCategory = "finance" | "data" | "automation" | "operations";
+
+export const projectCategories: Record<string, ProjectCategory[]> = {
+  "suivi-patrimoine": ["finance", "data"],
+  "backtest-optimisation-portefeuille": ["finance", "data"],
+  "projet-finance-cpp": ["finance"],
+  "projet-python-git-a4": ["finance", "data"],
+  "site-stage": ["data"],
+  "sporttrack": ["data", "automation"],
+  "smallcaps-screener-fr": ["finance", "data"],
+  "occifloc": ["operations", "automation"],
+  "projet-machine-learning": ["finance", "data"]
+};
+
 export type ProjectLink = {
     label: string;
     href: string;
@@ -1136,7 +1150,7 @@ export const projects: Project[] = [
         longDescription:
             "Ce projet est lié aux projets « Backtest et optimisation de portefeuille » et « Application de suivi de patrimoine »: il constitue la brique machine learning utilisée pour tester des signaux et comparer leur impact sur la performance portefeuille. Le repo structure un pipeline complet, de la préparation des données marché à la production de métriques test, avec une logique reproductible (scripts dédiés + orchestration run_all). L’approche combine des baselines classiques (Equal Weight, Markowitz Minimum Variance) et des modèles supervisés (Random Forest, Logistic Regression) pour prédire la direction des rendements journaliers et transformer ces probabilités en poids de portefeuille.",
         technologies: ["Python", "Pandas", "NumPy", "scikit-learn", "Matplotlib", "Seaborn"],
-        image: "/images/projects/projection_montecarlo.png",
+        image: "/images/projects/projet_ml_pipeline.png",
         featured: true,
 
         whatItShows:
@@ -1260,12 +1274,12 @@ export const projects: Project[] = [
             ],
             gallery: [
                 {
-                    src: "/images/projects/projection_montecarlo.png",
+                    src: "/images/projects/projet_ml_pipeline.png",
                     alt: "Pipeline machine learning de comparaison de stratégies portefeuille",
                     caption: "Vue synthétique du pipeline ML et des courbes de stratégies comparées.",
                 },
                 {
-                    src: "/images/projects/backtest_5ans.png",
+                    src: "/images/projects/projet_ml_random_forest.png",
                     alt: "Comparaison Random Forest et baselines sur période test",
                     caption: "Comparaison visuelle du modèle Random Forest face aux baselines financières.",
                 },
