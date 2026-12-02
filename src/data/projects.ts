@@ -1297,7 +1297,7 @@ const legacyProjects: Project[] = [
 // Keep only still-relevant older projects; demonstration videos are deliberately excluded.
 export const projects: Project[] = [
   ...newProjects,
-  ...legacyProjects.filter((project) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(project.slug)).map((project) => ({ ...project, featured: false, videoUrl: undefined }))
+  ...legacyProjects.filter((project) => ["sporttrack", "projet-finance-cpp", "projet-machine-learning"].includes(project.slug)).map((project) => ({ ...project, featured: false, videoUrl: undefined, image: "/images/projects/project-placeholder.svg", deepDive: project.deepDive && { ...project.deepDive, gallery: undefined } }))
 ];
 
 export function getFeaturedProjects() {

@@ -97,6 +97,7 @@ const featuredExperiencesEn: FeaturedExperience[] = [
 ];
 
 const timelineExperiencesFr: TimelineExperience[] = [
+  { period: "", title: "Certification AMF", description: "Certification des connaissances réglementaires et financières." },
   {
     period: "2024 - aujourd’hui",
     title: "ESILV · Études en ingénierie financière",
@@ -118,6 +119,7 @@ const timelineExperiencesFr: TimelineExperience[] = [
 ];
 
 const timelineExperiencesEn: TimelineExperience[] = [
+  { period: "", title: "AMF certification", description: "Certification in financial and regulatory knowledge." },
   {
     period: "2024 - Present",
     title: "ESILV · Financial Engineering studies",
@@ -259,7 +261,7 @@ const educationEntriesFr: CvExperience[] = [
 const educationEntriesEn: CvExperience[] = [
   { period: "", title: "AMF certification", description: "Certification in financial and regulatory knowledge." },
   {
-    period: "2024 - aujourd’hui",
+    period: "2024 - Present",
     title: "ESILV · Financial Engineering studies",
     description:
       "Financial engineering track focused on market risk, equity derivatives, commodities markets, and machine learning for finance."

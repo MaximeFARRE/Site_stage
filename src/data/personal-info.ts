@@ -29,13 +29,13 @@ const personalInfoFr: PersonalInfo = {
     "Finance quantitative, analyse de portefeuille et développement d’outils financiers.",
 
   shortBio:
-    "Étudiant en ingénierie financière à l’ESILV, orienté finance de marché, asset management et outils financiers. J’utilise Python, SQL, Linux et Streamlit pour analyser des données, backtester des stratégies et structurer des tableaux de bord.",
+    "Étudiant en ingénierie financière à l’ESILV et entrepreneur, je construis des outils autour de l’investissement, des données financières et de l’intelligence artificielle.",
 
   longBio: `
 Je suis étudiant en ingénierie financière à l’ESILV, avec un intérêt marqué pour la finance de marché, l’asset management, le private equity et la recherche quantitative.
 Je travaille sur des projets qui combinent analyse financière, structuration de données et développement d’outils : backtests, suivi de portefeuille, dashboards, automatisation de workflows et exploitation de données financières.
 
-J’utilise principalement Python, SQL, Linux, Git, Streamlit, Excel avancé et Bloomberg Terminal pour construire des analyses lisibles, reproductibles et utiles à la décision.
+J’utilise notamment Python, SQL, TypeScript, Excel, FactSet et des modèles d’IA locaux pour construire et explorer des outils utiles. Je m’appuie aussi sur des outils de développement assisté par IA.
 
 Mon expérience avec Occifloc reste un marqueur d’exécution : suivi de marges, relation client, trésorerie, priorisation et organisation. Elle complète mon profil sans en être le centre.
   `,
@@ -69,13 +69,13 @@ const personalInfoEn: PersonalInfo = {
     "Quantitative finance, portfolio analysis, and development of financial tools.",
 
   shortBio:
-    "Financial engineering student at ESILV, focused on capital markets, asset management, and financial tools. I use Python, SQL, Linux, and Streamlit to analyze data, backtest strategies, and structure decision-ready dashboards.",
+    "Financial engineering student at ESILV and entrepreneur, building tools for investment, financial data and artificial intelligence.",
 
   longBio: `
 I am a financial engineering student at ESILV, with strong interest in capital markets, asset management, private equity, and quantitative research.
 I work on projects combining financial analysis, data structuring, and tool development: backtests, portfolio monitoring, dashboards, workflow automation, and financial data processing.
 
-I mainly use Python, SQL, Linux, Git, Streamlit, advanced Excel, and Bloomberg Terminal to build analyses that are readable, reproducible, and useful for decision-making.
+I use Python, SQL, TypeScript, Excel, FactSet and local AI models to build and explore useful tools, including with AI-assisted development.
 
 My experience with Occifloc remains a strong execution marker: margin tracking, client relationship, cash management, prioritization, and organization. It complements my profile without being its center.
   `,

@@ -46,10 +46,6 @@ export const aboutKeyNumbers: KeyNumber[] = [
     label: "Création de l'entreprise Occifloc",
   },
   {
-    value: "35k€",
-    label: "Chiffre d’affaires atteint en 2025",
-  },
-  {
     value: String(projects.length),
     label: "Projets présentés",
   },
@@ -121,7 +117,6 @@ export function getAboutContent(locale: import("@/i18n/routing").Locale) {
     ],
     numbers: [
       { value: "2023", label: "Occifloc founded" },
-      { value: "€35k", label: "Revenue achieved in 2025" },
       { value: String(projects.length), label: "Projects presented" },
       { value: "2", label: "Areas of focus: analysis and operations" }
     ],
