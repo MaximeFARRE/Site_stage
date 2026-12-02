@@ -81,6 +81,18 @@ const en: Messages = {
     selected: "Featured",
     viewAllMobile: "View all projects"
   },
+  ProjectMix: {
+    title: "Projects by field",
+    total: "{count, plural, one {# project} other {# projects}}",
+    note: "A project can belong to more than one field.",
+    categories: {
+      finance: "Quantitative finance",
+      data: "Financial data",
+      automation: "AI and automation",
+      operations: "Entrepreneurship and apps",
+      academic: "Academic projects"
+    }
+  },
   ProjectsPage: {
     metadataTitle: "Projects",
     metadataDescription:
@@ -111,6 +123,7 @@ const en: Messages = {
       "Each project starts from a concrete need: track a portfolio, test a strategy, structure data, or run operations. The goal is to deliver an actionable result, not only a technical demo.",
     whatThisShows: "What this shows",
     viewDetail: "View details",
+    resultCount: "{count, plural, one {# project shown} other {# projects shown}}",
     noProjectForCategory: "No project found for category \u00ab {category} \u00bb.",
     ctaBadge: "Go further",
     ctaTitle: "Each project can be explored in more depth during an interview.",

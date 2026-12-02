@@ -79,6 +79,18 @@ const fr = {
     selected: "Sélection",
     viewAllMobile: "Voir tous les projets"
   },
+  ProjectMix: {
+    title: "Projets par domaine",
+    total: "{count, plural, one {# projet} other {# projets}}",
+    note: "Un projet peut relever de plusieurs domaines.",
+    categories: {
+      finance: "Finance quantitative",
+      data: "Données financières",
+      automation: "IA et automatisation",
+      operations: "Entrepreneuriat et applis",
+      academic: "Projets académiques"
+    }
+  },
   ProjectsPage: {
     metadataTitle: "Projets",
     metadataDescription:
@@ -109,6 +121,7 @@ const fr = {
       "Chaque projet part d'un besoin précis : suivre un portefeuille, tester une stratégie, structurer des données ou piloter une activité. L'objectif est de produire un résultat exploitable, pas seulement une démonstration technique.",
     whatThisShows: "Ce que cela montre",
     viewDetail: "Voir le détail",
+    resultCount: "{count, plural, one {# projet affiché} other {# projets affichés}}",
     noProjectForCategory: "Aucun projet trouvé pour la catégorie « {category} ».",
     ctaBadge: "Aller plus loin",
     ctaTitle: "Chaque projet peut être détaillé davantage en entretien.",
