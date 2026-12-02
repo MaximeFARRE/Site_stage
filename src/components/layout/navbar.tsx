@@ -41,7 +41,7 @@ export default function Navbar() {
             aria-label={t("brandAriaLabel")}
           >
             <span>{personalInfo.fullName}</span>
-            <span className="ticker-pill hidden sm:inline-flex">MFAR FP</span>
+            <span className="ticker-pill hidden sm:inline-flex">MFARR</span>
           </Link>
 
           <div className="flex items-center gap-2 md:hidden">

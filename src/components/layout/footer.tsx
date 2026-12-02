@@ -16,7 +16,7 @@ export default function Footer() {
             <span>
               © {new Date().getFullYear()} {personalInfo.fullName}
             </span>
-            <span className="ticker-pill">MFAR FP</span>
+            <span className="ticker-pill">MFARR</span>
           </div>
 
           <div className="flex items-center gap-4">

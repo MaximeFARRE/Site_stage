@@ -116,9 +116,9 @@ export default function CommandPalette() {
         code: "BIO <GO>",
         labelFr: "À propos — Finance & IA",
         labelEn: "About — Finance & AI",
-        hintFr: "MFAR FP",
-        hintEn: "MFAR FP",
-        keywords: ["bio", "mfar", "about", "propos", "ia", "ai", "profil"],
+        hintFr: "MFARR",
+        hintEn: "MFARR",
+        keywords: ["bio", "mfarr", "mfar", "about", "propos", "ia", "ai", "profil"],
         run: () => {
           router.push("/about");
           closePalette();
@@ -288,7 +288,7 @@ export default function CommandPalette() {
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3">
-              <span className="font-mono text-xs font-semibold tracking-wider text-[var(--primary)]">MFAR FP &gt;</span>
+              <span className="font-mono text-xs font-semibold tracking-wider text-[var(--primary)]">MFARR &gt;</span>
               <input
                 ref={inputRef}
                 type="text"

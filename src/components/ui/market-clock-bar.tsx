@@ -80,7 +80,7 @@ export default function MarketClockBar() {
         </div>
 
         <span className="hidden items-center gap-2 text-[var(--muted)] sm:inline-flex">
-          <span className="text-[var(--primary)]">MFAR FP</span>
+          <span className="text-[var(--primary)]">MFARR</span>
           <span aria-hidden="true">·</span>
           <span>PFE JAN 2028</span>
         </span>
