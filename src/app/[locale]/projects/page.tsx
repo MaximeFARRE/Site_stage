@@ -27,8 +27,28 @@ export async function generateMetadata({ params }: ProjectsPageProps): Promise<M
 export default async function ProjectsPage({ params }: ProjectsPageProps) {
   const locale = resolveLocale((await params).locale);
   const summaries = sortProjectsForDisplay(projects).map((source) => {
-    const { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes } = localizeProject(source, locale);
-    return { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes: outcomes.slice(0, 1), categories: projectCategories[slug] ?? [] };
+    const localized = localizeProject(source, locale);
+    const { slug, title, category, shortDescription, image, featured, whatItShows, technologies, outcomes, deepDive } = localized;
+    const visualSources = new Set<string>();
+    if (image && image !== "/images/projects/project-placeholder.svg") {
+      visualSources.add(image);
+    }
+    for (const item of deepDive?.gallery ?? []) {
+      visualSources.add(item.src);
+    }
+    return {
+      slug,
+      title,
+      category,
+      shortDescription,
+      image,
+      featured,
+      whatItShows,
+      technologies,
+      outcomes: outcomes.slice(0, 1),
+      categories: projectCategories[slug] ?? [],
+      visualCount: visualSources.size
+    };
   });
   return (
     <Suspense fallback={null}>

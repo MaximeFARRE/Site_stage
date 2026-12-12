@@ -46,6 +46,7 @@ export default async function ProjectPage({ params }: Props) {
   const en = locale === "en";
   const detail = project.deepDive;
   const hasHeroImage = project.image !== "/images/projects/project-placeholder.svg";
+  const heroGalleryMatch = (detail?.gallery ?? []).find((item) => item.src === project.image);
   const galleryItems = (detail?.gallery ?? []).filter((item) => item.src !== project.image);
   const hasTechnicalSection = Boolean(
     detail &&
@@ -72,6 +73,21 @@ export default async function ProjectPage({ params }: Props) {
             ))}
           </div>
         </div>
+
+        {(hasHeroImage || galleryItems.length > 0) && (
+          <ProjectLightbox
+            heroImage={
+              hasHeroImage
+                ? {
+                    src: project.image,
+                    alt: heroGalleryMatch?.alt ?? project.title,
+                    caption: heroGalleryMatch?.caption
+                  }
+                : undefined
+            }
+            galleryItems={galleryItems}
+          />
+        )}
 
         <div className="project-layout">
           <div>
@@ -105,13 +121,6 @@ export default async function ProjectPage({ params }: Props) {
             )}
           </div>
         </div>
-
-        {hasHeroImage && (
-          <ProjectLightbox
-            heroImage={{ src: project.image, alt: project.title }}
-            galleryItems={[]}
-          />
-        )}
 
         <div className="project-layout">
           <div>
@@ -168,10 +177,6 @@ export default async function ProjectPage({ params }: Props) {
               ))}
             </div>
           </div>
-        )}
-
-        {galleryItems.length > 0 && (
-          <ProjectLightbox galleryItems={galleryItems} />
         )}
 
         <div className="mt-16 flex flex-wrap gap-4">

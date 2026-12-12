@@ -36,11 +36,12 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
   }, [activeIndex, allImages.length]);
 
   const current = activeIndex !== null ? allImages[activeIndex] : null;
+  const totalCount = allImages.length;
 
   return (
-    <>
+    <div id="screens" className="scroll-mt-24 pb-12">
       {heroImage && (
-        <div className="my-8">
+        <figure className="mb-8">
           <button
             type="button"
             onClick={() => setActiveIndex(0)}
@@ -58,20 +59,36 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
               />
             </div>
             <span className="lightbox-badge">
-              {en ? "Click to zoom ↗" : "Cliquer pour agrandir ↗"}
+              {totalCount > 1
+                ? en
+                  ? `1 / ${totalCount} · Click to inspect ↗`
+                  : `1 / ${totalCount} · Cliquer pour explorer ↗`
+                : en
+                  ? "Click to zoom ↗"
+                  : "Cliquer pour agrandir ↗"}
             </span>
           </button>
-        </div>
+          {heroImage.caption && (
+            <figcaption className="mt-3 text-sm text-[var(--muted)]">{heroImage.caption}</figcaption>
+          )}
+        </figure>
       )}
 
       {galleryItems.length > 0 && (
-        <div id="screens" className="scroll-mt-24 border-t border-[var(--border)] pt-12">
-          <p className="eyebrow mb-6">{en ? "KEY SCREENS" : "CAPTURES CLÉS"}</p>
-          <div className="grid gap-8 md:grid-cols-2">
+        <div>
+          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+            <p className="eyebrow">
+              {en ? `KEY SCREENS & CHARTS (${totalCount})` : `CAPTURES & GRAPHES CLÉS (${totalCount})`}
+            </p>
+            <span className="font-mono text-xs text-[var(--muted)]">
+              {en ? "Click any visual for full-screen carousel (← / →)" : "Cliquer sur un visuel pour le carrousel plein écran (← / →)"}
+            </span>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {galleryItems.map((item, idx) => {
               const targetIndex = heroImage ? idx + 1 : idx;
               return (
-                <figure key={item.src}>
+                <figure key={item.src} className="flex flex-col">
                   <button
                     type="button"
                     onClick={() => setActiveIndex(targetIndex)}
@@ -83,16 +100,18 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
                         src={item.src}
                         alt={item.alt}
                         fill
-                        sizes="(max-width: 768px) 100vw, 50vw"
-                        className="object-cover object-top transition duration-300 group-hover:scale-[1.015]"
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover object-top transition duration-300 group-hover:scale-[1.02]"
                       />
                     </div>
                     <span className="lightbox-badge">
-                      {en ? "Zoom ↗" : "Agrandir ↗"}
+                      {targetIndex + 1} / {totalCount} ↗
                     </span>
                   </button>
                   {item.caption && (
-                    <figcaption className="mt-3 text-sm text-[var(--muted)]">{item.caption}</figcaption>
+                    <figcaption className="mt-2.5 text-xs leading-relaxed text-[var(--muted)]">
+                      {item.caption}
+                    </figcaption>
                   )}
                 </figure>
               );
@@ -162,6 +181,6 @@ export default function ProjectLightbox({ heroImage, galleryItems }: ProjectLigh
           </div>
         </div>
       )}
-    </>
+    </div>
   );
 }

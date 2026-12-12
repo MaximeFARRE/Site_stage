@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
@@ -11,12 +12,26 @@ import { Link } from "@/i18n/navigation";
 type CategoryId = "all" | ProjectCategory;
 const categories = ["all", ...projectCategoryIds] as const;
 
-function ProjectRowList({ items }: { items: ProjectSummary[] }) {
+function ProjectRowList({ items, en }: { items: ProjectSummary[]; en: boolean }) {
   return (
     <ul className="work-list" role="list">
       {items.map((project) => (
         <li key={project.slug}>
-          <Link href={`/projects/${project.slug}`} className="work-row">
+          <Link href={`/projects/${project.slug}`} className="work-row work-row-visual group">
+            <div className="work-thumb">
+              <Image
+                src={project.image}
+                alt={project.title}
+                fill
+                sizes="(max-width: 767px) 100vw, 220px"
+                className="object-cover object-top transition duration-300 group-hover:scale-[1.03]"
+              />
+              {project.visualCount > 1 && (
+                <span className="visual-count-badge">
+                  {en ? `${project.visualCount} views` : `${project.visualCount} vues`}
+                </span>
+              )}
+            </div>
             <div>
               <span className="work-category">{project.category}</span>
               <h3>{project.title}</h3>
@@ -92,7 +107,7 @@ export default function ProjectsPageContent({ projects }: { projects: ProjectSum
                   {en ? "Core financial, data & engineering builds" : "Pièces maîtresses finance, données & ingénierie"}
                 </h2>
               </div>
-              <ProjectRowList items={flagshipProjects} />
+              <ProjectRowList items={flagshipProjects} en={en} />
             </div>
 
             {academicProjects.length > 0 && (
@@ -103,7 +118,7 @@ export default function ProjectsPageContent({ projects }: { projects: ProjectSum
                     {en ? "Quantitative finance & machine learning coursework" : "Travaux d’école en finance quantitative & machine learning"}
                   </h2>
                 </div>
-                <ProjectRowList items={academicProjects} />
+                <ProjectRowList items={academicProjects} en={en} />
               </div>
             )}
 
@@ -115,13 +130,13 @@ export default function ProjectsPageContent({ projects }: { projects: ProjectSum
                     {en ? "Supporting personal & associative apps" : "Outils complémentaires et projets associatifs"}
                   </h2>
                 </div>
-                <ProjectRowList items={secondaryProjects} />
+                <ProjectRowList items={secondaryProjects} en={en} />
               </div>
             )}
           </div>
         ) : (
           <>
-            <ProjectRowList items={filtered} />
+            <ProjectRowList items={filtered} en={en} />
             {filtered.length === 0 && (
               <p className="py-8">
                 {t("noProjectForCategory", { category: t(`categories.${active}`) })}
