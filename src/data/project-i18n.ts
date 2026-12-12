@@ -1156,6 +1156,16 @@ const legacyTranslationsEn: Record<string, ProjectTranslation> = {
           src: "/images/projects/projet_ml_random_forest.png",
           alt: "Random Forest compared with baselines on the test period",
           caption: "Visual comparison of the Random Forest model against the financial baselines."
+        },
+        {
+          src: "/images/projects/projet_ml_correlation.png",
+          alt: "Asset return correlation matrix heatmap",
+          caption: "Daily return correlation matrix analyzed during exploratory data analysis."
+        },
+        {
+          src: "/images/projects/projet_ml_volatility.png",
+          alt: "20-day rolling volatility across assets",
+          caption: "20-day rolling volatility dynamics across the studied asset universe."
         }
       ]
     }

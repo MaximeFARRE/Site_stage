@@ -1288,6 +1288,16 @@ const legacyProjects: Project[] = [
                     alt: "Comparaison Random Forest et baselines sur période test",
                     caption: "Comparaison visuelle du modèle Random Forest face aux baselines financières.",
                 },
+                {
+                    src: "/images/projects/projet_ml_correlation.png",
+                    alt: "Matrice de corrélation des rendements de l’univers d’actifs",
+                    caption: "Matrice de corrélation des rendements quotidiens analysée lors de l’EDA.",
+                },
+                {
+                    src: "/images/projects/projet_ml_volatility.png",
+                    alt: "Volatilité glissante sur 20 jours par actif",
+                    caption: "Dynamique de volatilité glissante (fenêtre 20 jours) sur l’univers étudié.",
+                },
             ],
         },
     },
